@@ -46,7 +46,7 @@ export async function createPhone(renderer) {
   // Vidro frontal preto (a moldura em volta da tela).
   const glass = new THREE.Mesh(
     new THREE.ShapeGeometry(roundedRect(BODY_W - BEVEL * 2, BODY_H - BEVEL * 2, 0.24), 16),
-    new THREE.MeshPhysicalMaterial({ color: 0x030303, metalness: 0, roughness: 0.08, envMapIntensity: 1.2 }),
+    new THREE.MeshPhysicalMaterial({ color: 0x030303, metalness: 0, roughness: 0.15, envMapIntensity: 0.3 }),
   );
   glass.position.z = THICK / 2 + 0.0008;
 
@@ -56,7 +56,7 @@ export async function createPhone(renderer) {
   for (let i = 0; i < pos.count; i++) uv.setXY(i, pos.getX(i) / SCREEN_W + 0.5, pos.getY(i) / SCREEN_H + 0.5);
   const screenMat = new THREE.MeshPhysicalMaterial({
     color: 0x000000, emissive: 0xffffff, emissiveMap: strip, emissiveIntensity: 0,
-    metalness: 0, roughness: 0.1, envMapIntensity: 0.55,
+    metalness: 0, roughness: 0.22, envMapIntensity: 0.5, specularIntensity: 0.06,
   });
   const screen = new THREE.Mesh(screenGeo, screenMat);
   screen.position.z = THICK / 2 + 0.0016;
