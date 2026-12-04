@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JP | Cinematic 3D Business Card</title>
+  </head>
+  <body>
+    <main id="app">
+      <div id="stage"><canvas id="film" width="1080" height="1920"></canvas><div id="loading">Carregando…</div></div>
+      <div id="panel">
+        <header>
+          <h1>JP <span>| Cinematic 3D Business Card</span></h1>
+          <p id="scene">—</p>
+        </header>
+        <div class="row transport">
+          <button id="play" title="Reproduzir / pausar (espaço)">▶ Reproduzir</button>
+          <button id="restart" title="Reiniciar (R)">↺ Reiniciar</button>
+          <span id="time">00.00 / 15.00</span>
+        </div>
+        <input id="scrub" type="range" min="0" max="899" value="0" step="1" aria-label="Linha do tempo" />
+        <div id="marks"></div>
+        <div class="row">
+          <label>Qualidade do preview
+            <select id="quality">
+              <option value="1">Rápida (1 amostra)</option>
+              <option value="4">Média (4 amostras)</option>
+              <option value="16">Final (16 amostras)</option>
+            </select>
+          </label>
+          <label class="check"><input id="sound" type="checkbox" checked /> Trilha sonora</label>
+        </div>
+        <div class="row export">
+          <button id="export">⬇ Exportar MP4</button>
+          <label class="check"><input id="exportSound" type="checkbox" checked /> com som</label>
+          <span id="exportStatus"></span>
+        </div>
+        <p class="hint">1080 × 1920 · 60 fps · 15 s. A exportação renderiza quadro a quadro (16 amostras por quadro: motion blur, profundidade de campo e antialiasing) — não depende da velocidade do dispositivo.</p>
+      </div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,28 @@
+:root { color-scheme: dark; --silver: #c0c0c0; --grey: #757575; --graphite: #101010; --white: #f5f5f5; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #000; color: var(--white); font-family: Montserrat, system-ui, sans-serif; }
+#app { height: 100%; display: flex; gap: 28px; align-items: center; justify-content: center; padding: 20px; }
+#stage { position: relative; height: 100%; aspect-ratio: 9 / 16; max-width: 100%; }
+#film { width: 100%; height: 100%; display: block; background: #000; outline: 1px solid #1c1c1c; }
+#loading { position: absolute; inset: 0; display: grid; place-items: center; color: var(--grey); letter-spacing: 0.3em; font-size: 12px; text-transform: uppercase; }
+#panel { width: 340px; display: flex; flex-direction: column; gap: 14px; }
+h1 { margin: 0; font-size: 22px; font-weight: 400; letter-spacing: 0.12em; }
+h1 span { color: var(--grey); font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; }
+#scene { margin: 6px 0 0; color: var(--silver); font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; min-height: 1.2em; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button, select { background: var(--graphite); color: var(--white); border: 1px solid #2a2a2a; padding: 9px 14px; font: inherit; font-size: 12px; letter-spacing: 0.08em; cursor: pointer; border-radius: 2px; }
+button:hover:not(:disabled), select:hover { border-color: var(--grey); }
+button:disabled { opacity: 0.45; cursor: default; }
+#time { margin-left: auto; font-variant-numeric: tabular-nums; color: var(--silver); font-size: 12px; }
+#scrub { width: 100%; accent-color: var(--silver); }
+#marks { position: relative; height: 14px; margin-top: -10px; }
+#marks i { position: absolute; top: 0; width: 1px; height: 6px; background: var(--grey); }
+#marks b { position: absolute; top: 6px; transform: translateX(-50%); font-size: 8px; font-weight: 400; color: var(--grey); }
+label { font-size: 11px; color: var(--silver); letter-spacing: 0.06em; display: flex; flex-direction: column; gap: 6px; }
+label.check { flex-direction: row; align-items: center; }
+#exportStatus { font-size: 11px; color: var(--silver); }
+.hint { color: var(--grey); font-size: 11px; line-height: 1.6; margin: 0; }
+body.render #panel, body.render #loading { display: none; }
+body.render #app { padding: 0; display: block; }
+body.render #stage { width: 1080px; height: 1920px; }
+@media (max-width: 760px) { #app { flex-direction: column; height: auto; } #stage { height: 70vh; } #panel { width: 100%; } }
