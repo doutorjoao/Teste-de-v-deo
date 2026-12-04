@@ -47,7 +47,7 @@ export function createPost(renderer, width, height) {
     vertexShader: fsVertex,
     fragmentShader: /* glsl */ `
       uniform sampler2D tDiffuse; uniform float uWeight; varying vec2 vUv;
-      void main() { gl_FragColor = vec4(min(texture2D(tDiffuse, vUv).rgb, vec3(24.0)) * uWeight, 1.0); }`,
+      void main() { gl_FragColor = vec4(min(texture2D(tDiffuse, vUv).rgb, vec3(2.6)) * uWeight, 1.0); }`,
     blending: THREE.CustomBlending,
     blendEquation: THREE.AddEquation,
     blendSrc: THREE.OneFactor,

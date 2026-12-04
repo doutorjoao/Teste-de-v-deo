@@ -18,8 +18,8 @@ function buildStudioEnvironment(renderer) {
   // Key ampla e suave (frente, alto, esquerda).
   panel(s, { w: 9, h: 6, pos: [-7, 7, 9], intensity: 5 });
   // Strip lights verticais: reflexos metálicos controlados.
-  panel(s, { w: 0.7, h: 12, pos: [6.5, 1, 9], intensity: 16 });
-  panel(s, { w: 0.35, h: 10, pos: [1.5, 0, 12], intensity: 9 });
+  panel(s, { w: 0.7, h: 12, pos: [6.5, 1, 9], intensity: 10 });
+  panel(s, { w: 0.35, h: 10, pos: [1.5, 0, 12], intensity: 6.5 });
   // Rims laterais/traseiras: recortam as bordas.
   panel(s, { w: 1.2, h: 12, pos: [-11, 2, -3], intensity: 14 });
   panel(s, { w: 1.2, h: 12, pos: [11, 3, -4], intensity: 14 });
