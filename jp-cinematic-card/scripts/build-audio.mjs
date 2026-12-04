@@ -1,13 +1,16 @@
 // Sound design sintetizado (sem samples externos): grave atmosférico, pulsos eletrônicos,
 // texturas metálicas, whooshes, impacto na revelação do monograma e assinatura final.
-// Gera public/audio/jp-sound.wav (48 kHz, estéreo).
+// Gera public/audio/jp-sound.wav ou jp-escritorio.wav (48 kHz, estéreo):  node scripts/build-audio.mjs [cartao|escritorio].
 import { writeFileSync, mkdirSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const FILMS = { cartao: { dur: 15, file: 'jp-sound.wav' }, escritorio: { dur: 17, file: 'jp-escritorio.wav' } };
+const FILM = process.argv[2] ?? 'cartao';
+if (!FILMS[FILM]) throw new Error('Filme desconhecido: ' + FILM);
 const SR = 48000;
-const DUR = 15;
+const DUR = FILMS[FILM].dur;
 const N = SR * DUR;
 const L = new Float32Array(N);
 const R = new Float32Array(N);
@@ -59,6 +62,8 @@ function metal(t0, f, pan, gain, len = 2.4) {
 const sub = (t0, f0, f1, gain, len) =>
   add(t0, len, 0, (t) => { const f = f1 + (f0 - f1) * Math.exp(-t * 9); return Math.sin(TAU * (f1 * t + (f0 - f1) * (1 - Math.exp(-t * 9)) / 9)) * Math.exp(-t / (len * 0.3)) * gain * Math.min(1, t * 300) * (f > 0 ? 1 : 0); });
 
+const SCORES = {
+  cartao() {
 // ── Atmosfera grave contínua ───────────────────────────────────────────────────
 add(0, DUR, 0, (t) => {
   const env = smooth(0, 2.5, t) * 0.5 + smooth(2.4, 2.7, t) * 0.5;
@@ -109,6 +114,48 @@ sub(13.45, 80, 36.7, 0.5, 1.6);
 metal(13.45, 587.3, -0.25, 0.05, 1.6);
 metal(13.75, 880, 0.25, 0.042, 1.3);
 
+  },
+
+  escritorio() {
+// Atmosfera grave contínua + pad.
+add(0, DUR, 0, (t) => {
+  const env = smooth(0, 1.8, t) * (1 - smooth(DUR - 1.1, DUR - 0.1, t));
+  const swell = 0.75 + 0.25 * Math.sin(TAU * 0.11 * t);
+  return (Math.sin(TAU * 36.7 * t) * 0.15 + Math.sin(TAU * 55 * t + 0.4) * 0.085 + Math.sin(TAU * 73.4 * t) * 0.03) * env * swell;
+});
+for (const [f, pan, g] of [[146.8, -0.4, 0.02], [220, 0.4, 0.015], [293.7, 0, 0.009]]) {
+  add(1.0, DUR - 1.4, pan, (t, x) => Math.sin(TAU * f * t + Math.sin(TAU * 0.2 * t) * 0.6) * g * smooth(0, 0.15, x) * (1 - smooth(0.9, 1, x)));
+}
+// 01 · O convite: luz varre o cartão, a pergunta entra.
+whoosh(0.2, 2.6, -0.3, 900, 4800, 0.5, 0.045);
+metal(0.6, 293.7, 0, 0.035, 3.0);
+[1.0, 1.4, 1.8, 2.15].forEach((t, i) => blip(t, 1480 + i * 140, i % 2 ? 0.5 : -0.5, 0.022, 0.035));
+// 02 · O contato direto: giro até o verso.
+whoosh(2.8, 1.8, 0.3, 300, 2200, 0.6, 0.075);
+sub(4.45, 66, 41, 0.26, 1.6);
+metal(4.5, 440, 0.2, 0.018, 2.2);
+// 03 · O escritório inteiro: o celular emerge e a tela acende.
+whoosh(5.4, 2.2, 0, 180, 1600, 0.6, 0.09);
+sub(5.6, 48, 36.7, 0.3, 2.4);
+for (let i = 0; i < 9; i++) blip(6.55 + 1.2 * (1 - Math.pow(1 - i / 9, 1.6)), 880 * Math.pow(2, [0, 7, 12, 19, 24][i % 5] / 12) * (i > 4 ? 1 : 0.5), (i % 3) - 1, 0.02, 0.045);
+sub(7.4, 86, 38, 0.5, 2.0);
+metal(7.4, 587.3, 0, 0.045, 2.6);
+// 04 · Por dentro do site: três gestos de rolagem, uma nota por seção.
+[[8.62, 659.3], [10.02, 784], [11.42, 880]].forEach(([t, f], i) => {
+  whoosh(t, 0.42, i % 2 ? 0.3 : -0.3, 2600, 700, 0.7, 0.06);
+  blip(t + 0.4, 1320, i % 2 ? 0.4 : -0.4, 0.02, 0.03);
+  metal(t + 0.42, f, i % 2 ? -0.3 : 0.3, 0.02, 1.8);
+});
+// 05 · Assinatura.
+whoosh(13.05, 1.5, -0.2, 320, 1900, 0.6, 0.07);
+for (let i = 0; i < 6; i++) blip(13.1 + i * 0.1, 2637 * Math.pow(2, -i * 2 / 12), i % 2 ? 0.6 : -0.6, 0.013, 0.03);
+sub(14.55, 80, 36.7, 0.5, 1.8);
+metal(14.55, 587.3, -0.25, 0.05, 1.8);
+metal(14.85, 880, 0.25, 0.042, 1.5);
+  },
+};
+SCORES[FILM]();
+
 // ── Reverberação curta (combs + all-pass) e master ────────────────────────────
 function reverb(x, delays, fb, mix) {
   const out = new Float32Array(N);
@@ -136,11 +183,11 @@ pcm.writeUInt16LE(1, 20); pcm.writeUInt16LE(2, 22); pcm.writeUInt32LE(SR, 24); p
 pcm.writeUInt16LE(4, 32); pcm.writeUInt16LE(16, 34); pcm.write('data', 36); pcm.writeUInt32LE(N * 4, 40);
 for (let i = 0; i < N; i++) {
   const t = i / SR;
-  const fade = Math.min(1, t / 0.02) * (1 - smooth(14.45, 14.97, t));
+  const fade = Math.min(1, t / 0.02) * (1 - smooth(DUR - 0.55, DUR - 0.03, t));
   pcm.writeInt16LE(Math.round(Math.tanh(L[i] * g * 1.15) / Math.tanh(1.15) * 32000 * fade), 44 + i * 4);
   pcm.writeInt16LE(Math.round(Math.tanh(R[i] * g * 1.15) / Math.tanh(1.15) * 32000 * fade), 46 + i * 4);
 }
 const dir = path.join(root, 'public/audio');
 mkdirSync(dir, { recursive: true });
-writeFileSync(path.join(dir, 'jp-sound.wav'), pcm);
-console.log('áudio gerado: public/audio/jp-sound.wav');
+writeFileSync(path.join(dir, FILMS[FILM].file), pcm);
+console.log('áudio gerado: public/audio/' + FILMS[FILM].file);

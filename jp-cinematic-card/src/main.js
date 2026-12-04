@@ -1,17 +1,18 @@
 // Preview interativo: reprodução, pausa, timeline, reinício, som e exportação em MP4.
-import { FILM, SCENES } from './config.js';
+import { FILM, FILMS, selectFilm } from './config.js';
 import { createFilm } from './film.js';
 import { exportMP4 } from './export.js';
 import './ui.css';
 
 const params = new URLSearchParams(location.search);
 const renderMode = params.has('render');
+selectFilm(params.get('film'));
 if (renderMode) document.body.classList.add('render');
 
 const $ = (id) => document.getElementById(id);
 const canvas = $('film');
 const audio = new Audio();
-if (!renderMode) { audio.src = import.meta.env.BASE_URL + 'audio/jp-sound.wav'; audio.preload = 'auto'; }
+if (!renderMode) { audio.src = import.meta.env.BASE_URL + 'audio/' + FILM.audio; audio.preload = 'auto'; }
 
 const film = await createFilm(canvas);
 $('loading').remove();
@@ -37,7 +38,7 @@ function show(i, samples) {
   const t = frame / FILM.fps;
   $('scrub').value = frame;
   $('time').textContent = `${fmt(t)} / ${fmt(FILM.duration)}`;
-  $('scene').textContent = 'Cena ' + [...SCENES].reverse().find((s) => t >= s.t).name;
+  $('scene').textContent = 'Cena ' + [...FILM.scenes].reverse().find((s) => t >= s.t).name;
 }
 
 function setPlaying(p) {
@@ -70,7 +71,10 @@ function tick(now) {
 
 if (!renderMode) {
   $('scrub').max = FILM.frames - 1;
-  for (const s of SCENES) {
+  for (const [id, f] of Object.entries(FILMS)) $('filmSelect').add(new Option(f.label, id, false, id === FILM.id));
+  $('filmSelect').onchange = (e) => { location.search = '?film=' + e.target.value; };
+  $('hint').textContent = `1080 × 1920 · 60 fps · ${FILM.duration} s. A exportação renderiza quadro a quadro (16 amostras por quadro: motion blur, profundidade de campo e antialiasing) — não depende da velocidade do dispositivo.`;
+  for (const s of FILM.scenes) {
     const x = (s.t / FILM.duration) * 100;
     $('marks').insertAdjacentHTML('beforeend', `<i style="left:${x}%"></i><b style="left:${x + 8}%">${s.name.slice(0, 2)}</b>`);
   }
@@ -96,7 +100,7 @@ if (!renderMode) {
       await exportMP4({
         film,
         withAudio: $('exportSound').checked,
-        audioUrl: import.meta.env.BASE_URL + 'audio/jp-sound.wav',
+        audioUrl: import.meta.env.BASE_URL + 'audio/' + FILM.audio,
         onProgress: (i, n, note) => { $('exportStatus').textContent = note ?? `Renderizando ${i}/${n}`; },
       });
       $('exportStatus').textContent = 'MP4 exportado.';

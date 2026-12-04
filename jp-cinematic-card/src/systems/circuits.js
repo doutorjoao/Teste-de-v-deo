@@ -171,7 +171,7 @@ export function createCircuits(scene) {
     group,
     apply(s, cardY, t) {
       group.visible = s.grow > 0.001;
-      group.position.set(0, cardY, 0);
+      group.position.set(0, cardY, s.circZ);
       group.rotation.y = s.circRy * DEG;
       material.uniforms.uGrow.value = s.grow;
       material.uniforms.uInt.value = s.circInt;

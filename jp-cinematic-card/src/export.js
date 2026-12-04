@@ -85,7 +85,7 @@ export async function exportMP4({ film, withAudio, audioUrl, samples = 16, onPro
   const blob = new Blob([muxer.target.buffer], { type: 'video/mp4' });
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob);
-  a.download = audioBuffer ? 'jp-cinematic-card.mp4' : 'jp-cinematic-card-sem-som.mp4';
+  a.download = FILM.file + (audioBuffer ? '.mp4' : '-sem-som.mp4');
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 10_000);
   return blob;

@@ -10,6 +10,9 @@ import { createCircuits } from './systems/circuits.js';
 import { createPost } from './systems/post.js';
 import { createTitles } from './systems/titles.js';
 import { createTimeline } from './timeline/timeline.js';
+import { createEscritorioTimeline, ESCRITORIO_CUES } from './timeline/escritorio.js';
+import { createPhone } from './systems/phone.js';
+import { createCaptions } from './systems/captions.js';
 
 const DEG = Math.PI / 180;
 const EDGE_SILVER = new THREE.Color(0x4a4a4a);
@@ -26,7 +29,13 @@ export async function createFilm(canvas) {
   const scene = new THREE.Scene();
   scene.background = new THREE.Color(0x000000);
 
-  const [textures, titles] = await Promise.all([loadCardTextures(renderer), createTitles(width, height)]);
+  const office = FILM.id === 'escritorio';
+  const [textures, titles, phone] = await Promise.all([
+    loadCardTextures(renderer),
+    office ? createCaptions(width, height, ESCRITORIO_CUES) : createTitles(width, height),
+    office ? createPhone(renderer) : null,
+  ]);
+  if (phone) scene.add(phone.group);
 
   const card = createCard(textures);
   const card2 = createCard(textures);
@@ -38,14 +47,14 @@ export async function createFilm(canvas) {
   const circuits = createCircuits(scene);
   const post = createPost(renderer, width, height);
   post.final.tTitle.value = titles.texture;
-  const timeline = createTimeline();
+  const timeline = office ? createEscritorioTimeline() : createTimeline();
 
   // Aplica o estado da timeline no instante t a todos os sistemas.
   function apply(t) {
     const s = timeline.seek(t);
     const bob = s.float * Math.sin(t * 1.45) * 0.035;
     const y = s.cardY + bob;
-    card.group.position.set(0, y, 0);
+    card.group.position.set(s.cardX, y, s.cardZ);
     card.group.rotation.set(s.cardRx * DEG + s.float * Math.sin(t * 1.1 + 1) * 0.012, s.cardRy * DEG, s.cardRz * DEG, 'YXZ');
 
     card.front.uBase.value = s.base;
@@ -78,18 +87,21 @@ export async function createFilm(canvas) {
       c2 = { x: 0, y: y2, z: s.card2Z };
     }
 
-    rig.apply(s, s.cardY);
+    // No filme do escritório a câmera e os circuitos têm posição própria (não seguem o cartão).
+    if (phone) c2 = phone.apply(s) ?? c2;
+    rig.apply(s, office ? 0 : s.cardY);
     lighting.apply(s);
     stage.apply(s, y, c2);
-    circuits.apply(s, s.cardY, t);
+    circuits.apply(s, office ? s.circY : s.cardY, t);
     return s;
   }
 
   let lastSamples = 0;
   function renderAt(t, samples = 1) {
     const s = apply(t);
-    titles.apply(s.title, s.gold);
-    post.final.uTitle.value = s.title > 0 ? 1 : 0;
+    if (office) titles.apply(t);
+    else titles.apply(s.title, s.gold);
+    post.final.uTitle.value = office || s.title > 0 ? 1 : 0;
     post.final.uFade.value = s.fade;
     post.final.uExposure.value = s.exposure;
     post.final.uSeed.value = Math.round(t * FILM.fps) % 977;

@@ -10,10 +10,12 @@
     "preview": "vite preview",
     "textures": "node scripts/build-textures.mjs",
     "audio": "node scripts/build-audio.mjs",
+    "capture-site": "node scripts/capture-site.mjs",
     "render": "node scripts/render.mjs",
     "still": "node scripts/still.mjs"
   },
   "dependencies": {
+    "@fontsource/cormorant-garamond": "^5.3.0",
     "@fontsource/montserrat": "^5.3.0",
     "gsap": "^3.15.1",
     "mp4-muxer": "^5.2.2",

@@ -1,6 +1,6 @@
 node_modules/
 dist/
-output/frames/
+output/frames*/
 output/stills/
 output/test*/
-output/render.log
+output/*.log

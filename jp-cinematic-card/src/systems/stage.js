@@ -112,7 +112,7 @@ export function createStage(scene, { width, height }) {
       floor.visible = s.reflect > 0.001 || s.pool > 0.001;
       fu.uReflect.value = s.reflect;
       fu.uPool.value = s.pool;
-      fu.uCard.value.set(0, 0, s.cardRy * DEG, bottomGap(cardY));
+      fu.uCard.value.set(s.cardX, s.cardZ, s.cardRy * DEG, bottomGap(cardY));
       if (card2) fu.uCard2.value.set(card2.x, card2.z, 0, bottomGap(card2.y));
       else fu.uCard2.value.set(0, 0, 0, 99);
       bu.uInt.value = s.backdrop;

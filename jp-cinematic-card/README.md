@@ -16,6 +16,27 @@ páginas do PDF original usadas diretamente como texturas das faces do cartão.
 | `public/audio/jp-sound.wav` | Sound design sintetizado (48 kHz estéreo) |
 | `reference/cartao-jp.pdf` | PDF original do cartão |
 
+## Segundo filme: "Escritório virtual" (cartão + site)
+
+`output/jp-escritorio-virtual.mp4` (e `-sem-som.mp4`) — 17 s, mesmo formato. O cartão dourado
+faz o convite e o site aparece num celular 3D, com legendas sincronizadas.
+
+| Tempo | Cena | Legenda |
+| --- | --- | --- |
+| 0 – 3 s | 01 O convite | "Já conhece o nosso escritório virtual?" |
+| 3 – 5,6 s | 02 O contato direto | "No cartão, o contato direto." (verso: nome, contatos, QR Code) |
+| 5,6 – 8,6 s | 03 O escritório inteiro | "No site, o escritório inteiro." (o celular emerge da superfície e a tela acende) |
+| 8,6 – 13,2 s | 04 Por dentro do site | Golpes do momento · Teste rápido · Triagem do caso |
+| 13,2 – 17 s | 05 Assinatura | "Seu escritório virtual está a um toque." + endereço do site |
+
+- O QR Code do cartão abre o WhatsApp, não o site — por isso o roteiro separa "contato direto"
+  (cartão) de "escritório inteiro" (site).
+- As telas do site são capturas reais da versão para celular (`npm run capture-site` refaz
+  `public/textures/site_strip.jpg` quando o site mudar).
+- Legendas e tempos: `ESCRITORIO_CUES` em `src/timeline/escritorio.js`.
+- Render: `npm run render -- --film escritorio`. Trilha: `npm run audio -- escritorio`.
+- No preview, o seletor "Filme" alterna entre os dois.
+
 ## Rodar
 
 ```bash
@@ -87,11 +108,14 @@ src/
   film.js              monta a cena e expõe renderAt(t)
   main.js / ui.css     preview interativo
   export.js            exportação MP4 no navegador (WebCodecs + mp4-muxer)
-  timeline/timeline.js roteiro: todos os keyframes
-  systems/             card, materials, lighting, stage, camera, circuits, titles, post
+  timeline/core.js     estado inicial e construtor de timelines (GSAP)
+  timeline/timeline.js roteiro do filme do cartão
+  timeline/escritorio.js roteiro e legendas do filme do escritório virtual
+  systems/             card, materials, lighting, stage, camera, circuits, titles, captions, phone, post
 scripts/
   build-textures.mjs   PDF -> texturas PBR
-  build-audio.mjs      sound design
+  build-audio.mjs      sound design (uma trilha por filme)
+  capture-site.mjs     capturas do site para a tela do celular
   render.mjs           render offline paralelo + ffmpeg
   still.mjs            quadros de revisão
 ```

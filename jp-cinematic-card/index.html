@@ -11,12 +11,13 @@
       <div id="panel">
         <header>
           <h1>JP <span>| Cinematic 3D Business Card</span></h1>
+          <label>Filme <select id="filmSelect"></select></label>
           <p id="scene">—</p>
         </header>
         <div class="row transport">
           <button id="play" title="Reproduzir / pausar (espaço)">▶ Reproduzir</button>
           <button id="restart" title="Reiniciar (R)">↺ Reiniciar</button>
-          <span id="time">00.00 / 15.00</span>
+          <span id="time"></span>
         </div>
         <input id="scrub" type="range" min="0" max="899" value="0" step="1" aria-label="Linha do tempo" />
         <div id="marks"></div>
@@ -35,7 +36,7 @@
           <label class="check"><input id="exportSound" type="checkbox" checked /> com som</label>
           <span id="exportStatus"></span>
         </div>
-        <p class="hint">1080 × 1920 · 60 fps · 15 s. A exportação renderiza quadro a quadro (16 amostras por quadro: motion blur, profundidade de campo e antialiasing) — não depende da velocidade do dispositivo.</p>
+        <p class="hint" id="hint"></p>
       </div>
     </main>
     <script type="module" src="/src/main.js"></script>

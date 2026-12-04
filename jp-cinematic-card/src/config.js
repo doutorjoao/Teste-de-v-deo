@@ -1,11 +1,16 @@
 // Especificações do filme e medidas compartilhadas por todos os sistemas.
 export const FILM = {
+  id: 'cartao',
   width: 1080,
   height: 1920,
   fps: 60,
   duration: 15,
   get frames() { return this.fps * this.duration; },
   shutter: 0.5, // fração do intervalo do quadro com o obturador aberto (180°)
+  scenes: [],
+  audio: '',
+  file: '',
+  label: '',
 };
 
 // Cartão em unidades de mundo. Proporção exata da página do PDF (374.16 x 242.16 pt).
@@ -44,6 +49,27 @@ export const SCENES = [
   { t: 10.5, name: '05 — Identidade profissional' },
   { t: 13, name: '06 — Assinatura cinematográfica' },
 ];
+
+const SCENES_ESCRITORIO = [
+  { t: 0, name: '01 — O convite' },
+  { t: 3, name: '02 — O contato direto' },
+  { t: 5.6, name: '03 — O escritório inteiro' },
+  { t: 8.6, name: '04 — Por dentro do site' },
+  { t: 13.2, name: '05 — Assinatura' },
+];
+
+// Filmes do projeto. `?film=<id>` na URL escolhe qual carregar.
+export const FILMS = {
+  cartao: { label: 'Cartão de visitas', duration: 15, scenes: SCENES, audio: 'jp-sound.wav', file: 'jp-cinematic-card' },
+  escritorio: { label: 'Escritório virtual (cartão + site)', duration: 17, scenes: SCENES_ESCRITORIO, audio: 'jp-escritorio.wav', file: 'jp-escritorio-virtual' },
+};
+
+export function selectFilm(id) {
+  const key = FILMS[id] ? id : 'cartao';
+  Object.assign(FILM, FILMS[key], { id: key });
+  return FILM;
+}
+selectFilm('cartao');
 
 export const PALETTE = {
   black: 0x000000,
