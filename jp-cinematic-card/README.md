@@ -36,6 +36,8 @@ faz o convite e o site aparece num celular 3D, com legendas sincronizadas.
 - Legendas e tempos: `ESCRITORIO_CUES` em `src/timeline/escritorio.js`.
 - Render: `npm run render -- --film escritorio`. Trilha: `npm run audio -- escritorio`.
 - No preview, o seletor "Filme" alterna entre os dois.
+- Capa do vídeo: `npm run cover` gera `output/capa-escritorio-virtual.png` e `.jpg`
+  (texto e enquadramento em `ESCRITORIO_COVER`, no mesmo arquivo das legendas).
 
 ## Rodar
 

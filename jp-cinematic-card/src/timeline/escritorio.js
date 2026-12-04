@@ -42,6 +42,20 @@ export const ESCRITORIO_CUES = [
   ] },
 ];
 
+// Capa do vídeo (Reels): quadro da assinatura com a pergunta de abertura. Tudo o que importa
+// fica na faixa central 4:5, que é o que aparece no grid do perfil.
+export const ESCRITORIO_COVER = {
+  t: 15.6,
+  state: { camDist: 21, camTy: 0.3 },
+  cues: [
+    { t0: 0, t1: 99, y: 0.655, lines: [
+      { text: 'Já conhece o nosso', style: 'serif', scale: 1.05, gap: 1.12 },
+      { text: 'escritório virtual?', style: 'serifGold', scale: 1.38, gap: 1.75 },
+      { text: 'João Pedro Gomes · Direito Digital', style: 'label', scale: 0.82 },
+    ] },
+  ],
+};
+
 export function createEscritorioTimeline() {
   return buildTimeline((key) => {
     // ── 01 · O convite (0 – 3s) ──────────────────────────────────────────────────

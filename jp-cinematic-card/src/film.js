@@ -10,7 +10,7 @@ import { createCircuits } from './systems/circuits.js';
 import { createPost } from './systems/post.js';
 import { createTitles } from './systems/titles.js';
 import { createTimeline } from './timeline/timeline.js';
-import { createEscritorioTimeline, ESCRITORIO_CUES } from './timeline/escritorio.js';
+import { createEscritorioTimeline, ESCRITORIO_CUES, ESCRITORIO_COVER } from './timeline/escritorio.js';
 import { createPhone } from './systems/phone.js';
 import { createCaptions } from './systems/captions.js';
 
@@ -30,9 +30,11 @@ export async function createFilm(canvas) {
   scene.background = new THREE.Color(0x000000);
 
   const office = FILM.id === 'escritorio';
+  // ?cover: monta a capa (legendas e enquadramento próprios) em vez do filme.
+  const cover = office && new URLSearchParams(location.search).has('cover') ? ESCRITORIO_COVER : null;
   const [textures, titles, phone] = await Promise.all([
     loadCardTextures(renderer),
-    office ? createCaptions(width, height, ESCRITORIO_CUES) : createTitles(width, height),
+    office ? createCaptions(width, height, cover ? cover.cues : ESCRITORIO_CUES) : createTitles(width, height),
     office ? createPhone(renderer) : null,
   ]);
   if (phone) scene.add(phone.group);
@@ -52,6 +54,7 @@ export async function createFilm(canvas) {
   // Aplica o estado da timeline no instante t a todos os sistemas.
   function apply(t) {
     const s = timeline.seek(t);
+    if (cover) Object.assign(s, cover.state);
     const bob = s.float * Math.sin(t * 1.45) * 0.035;
     const y = s.cardY + bob;
     card.group.position.set(s.cardX, y, s.cardZ);
@@ -114,6 +117,7 @@ export async function createFilm(canvas) {
     renderer, scene, timeline, canvas,
     renderAt,
     renderFrame(i, samples) { renderAt(i / FILM.fps, samples); },
+    renderCover(samples) { if (cover) renderAt(cover.t, samples); },
     get lastSamples() { return lastSamples; },
   };
 }

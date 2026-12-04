@@ -22,6 +22,7 @@ window.__film = {
   frames: FILM.frames,
   renderFrame: (i, samples) => film.renderFrame(i, samples),
   png: () => canvas.toDataURL('image/png'),
+  renderCover: (samples) => film.renderCover(samples),
 };
 
 let frame = 0;
