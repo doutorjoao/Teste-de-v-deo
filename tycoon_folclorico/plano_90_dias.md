@@ -13,9 +13,14 @@
 
 ## 1. Posicionamento (prompt 1)
 
-**Em uma frase:** *"O dev brasileiro que está criando um tycoon de Roblox com raids e o folclore e mostra tudo: leaks, raids, histórias e bastidores."*
+**Em uma frase:** *"O dev brasileiro que está criando um tycoon de Roblox com raids de chefões do folclore e mostra tudo: leaks, raids, histórias e bastidores."*
 
-**O que torna o jogo diferente:** **raids** (o mesmo tipo de mecânica de "Roube um Ovo" e "Roube um Brainrot", que dominam os Shorts de tycoon) e **histórias** (as lendas reais dentro do jogo). Cada lenda tem sua base, suas armas, casas e decorações. Os roteiros dos leaks estão em `leaks.md`.
+**O que torna o jogo diferente:**
+- **Raids:** missões em grupo contra o jogo, com várias fases (a da Iara tem 5: atravessar o rio, salvar os aldeões, quebra-cabeça, pérolas e chefão) e um **chefão com 3 transformações** (básica, intermediária e final).
+- **Histórias:** as lendas reais contadas pelas fases da raid.
+- **Tycoon:** cada lenda tem sua base, suas armas, casas e decorações.
+
+**Na prática:** **8 lendas, 8 raids, 24 formas de chefão.** É conteúdo para meses: cada fase vira um Short, e cada forma final vira uma revelação. Os roteiros estão em `leaks.md`.
 
 **Por que funciona:**
 - O tema é **único**. Quase não existe conteúdo de Roblox com folclore brasileiro.
@@ -117,7 +122,7 @@ Na busca "folclore roblox", os vídeos mais vistos **não são jogos**: são mem
 
 #### O que domina os Shorts de tycoon agora
 - O jogo da moda é **"Roube um Ovo"**, e antes dele foi "Roube um Brainrot". Os Shorts que estouram são de **"upei minha base pro nível X"**, de **POV** e de **"ele fez algo IMPERDOÁVEL"**.
-- Também apareceu um "Roube um Exu" (15 mil views), um jogo de "roube" com tema brasileiro. **Ideia para o jogo:** uma mecânica de **roubar ou capturar lendas da base dos outros** pegaria carona nessa tendência.
+- Também apareceu um "Roube um Exu" (15 mil views), um jogo de "roube" com tema brasileiro. **O seu jogo vai por outro caminho:** raids de chefões em fases (cooperativo). Isso conversa mais com o público de "boss fight" e de desafio, e os vídeos de chefão, de fase difícil e de "forma final" têm ganchos naturais. Se um dia quiser pegar carona na onda do "roube", dá para pensar num modo extra, mas não precisa.
 - **Duração** dos virais: de 13 a 50 segundos, como no plano.
 - O formato **"quem ganha?"** está forte: "Lendas do Brasil x Lendas do Mundo. Quem ganha?" fez **967 mil views em 5 dias**. Combina com a ideia #7 (ranking de lendas).
 
