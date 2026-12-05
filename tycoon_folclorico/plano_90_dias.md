@@ -13,7 +13,9 @@
 
 ## 1. Posicionamento (prompt 1)
 
-**Em uma frase:** *"O dev brasileiro que está criando um jogo de Roblox com o folclore e mostra tudo: leaks, bastidores e o que funciona."*
+**Em uma frase:** *"O dev brasileiro que está criando um tycoon de Roblox com raids e o folclore e mostra tudo: leaks, raids, histórias e bastidores."*
+
+**O que torna o jogo diferente:** **raids** (o mesmo tipo de mecânica de "Roube um Ovo" e "Roube um Brainrot", que dominam os Shorts de tycoon) e **histórias** (as lendas reais dentro do jogo). Cada lenda tem sua base, suas armas, casas e decorações. Os roteiros dos leaks estão em `leaks.md`.
 
 **Por que funciona:**
 - O tema é **único**. Quase não existe conteúdo de Roblox com folclore brasileiro.
