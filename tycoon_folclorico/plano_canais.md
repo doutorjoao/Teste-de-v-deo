@@ -15,7 +15,7 @@ O perfil é do **criador** (você), e o Tycoon Folclórico é o primeiro jogo. A
 Use **o mesmo @ em todas as redes**, para quem achar você numa encontrar nas outras.
 
 **Foto de perfil:** `perfil/foto_perfil_1080.png` (avatar com contorno verde sobre o fundo de terminal hacker). Serve nas três redes.
-**Banner do YouTube:** `perfil/banner_youtube_2560x1440.png`. O nome e o rosto ficam dentro da área que aparece no celular.
+**Banner do YouTube:** `perfil/banner_youtube_2560x1440.png`, a arte do ChatGPT adaptada ao tamanho do YouTube (o original está em `perfil/banner_chatgpt_original.png`). O nome e o rosto ficam dentro da área que aparece no celular.
 
 **Cores da marca:** preto `#080C0A`, verde terminal `#39FF78` e o laranja/vermelho do fogo. Use as mesmas nas thumbnails e nos textos dos vídeos.
 **Fonte dos títulos:** JetBrains Mono ExtraBold (estilo código).
