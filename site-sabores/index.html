@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gole Seis Sabores</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a drinks brand landing page, playful but polished
+   IDEA a menu board where each drink is its own coloured world you swipe into
+   PICTURE one big illustrated cup per flavour, ingredients floating in depth layers, giant name behind
+   COLOUR each flavour owns its full-bleed field; the page below takes that flavour's night tone
+   TYPE Anton for the giant word, Fraunces italic for drink names, DM Sans for text
+   LAYOUT laptop: name and text left, cup right, picker bar along the bottom; phone: name, cup, text, bar */
+:root{color-scheme:dark;--deep:#13220e;--cbg:#3f7a30;--cink:#f4f8ea}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--deep);color:#f6f1ea;font:16px/1.55 "DM Sans",system-ui,sans-serif;overflow-x:clip;transition:background-color .6s}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,.track:focus-visible{outline:3px solid #fff;outline-offset:3px}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+
+.nav{position:absolute;z-index:5;top:0;left:0;right:0;display:flex;align-items:center;gap:28px;padding:18px max(5vw,16px);color:var(--cink);transition:color .6s}
+.logo{font:italic 500 32px/1 Fraunces,Georgia,serif;text-decoration:none;margin-right:auto}
+.nav a.l{text-decoration:none;font-weight:500}
+.nav a.l:hover{text-decoration:underline}
+.bag{border:2px solid currentColor;background:none;border-radius:999px;padding:9px 18px;min-height:44px;font-weight:700}
+
+.hero{position:relative}
+.track{display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;position:relative;overflow:hidden;background:var(--bg);color:var(--ink);display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);grid-template-areas:"head stage" "body stage";align-content:center;column-gap:4vw;min-height:min(100svh,900px);padding:110px max(5vw,16px) 140px}
+.word{position:absolute;left:62%;top:46%;transform:translate(-50%,-50%) translateX(calc(var(--d,0)*32%));font:clamp(110px,19vw,300px)/.9 Anton,Impact,sans-serif;color:color-mix(in srgb,var(--ink) 13%,transparent);white-space:nowrap;pointer-events:none;user-select:none}
+.head{grid-area:head;align-self:end;position:relative}
+.body{grid-area:body;position:relative;max-width:460px}
+.head h2{font:italic 500 clamp(44px,6.2vw,80px)/1.02 Fraunces,Georgia,serif;letter-spacing:-.02em;margin:0 0 12px;text-wrap:balance}
+.tag{font-weight:700;font-size:19px;margin:0}
+.body p{margin:14px 0 18px;font-size:17px}
+.notes{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.notes li{border:1.5px solid color-mix(in srgb,var(--ink) 45%,transparent);border-radius:999px;padding:4px 14px;font-size:14px;font-weight:500}
+.stage{grid-area:stage;position:relative;height:min(64svh,600px);min-height:340px}
+.cup{position:absolute;left:50%;top:50%;height:96%;aspect-ratio:300/460;translate:-50% -50%;transform:translateX(calc(var(--d,0)*-14%)) rotate(calc(var(--d,0)*-12deg))}
+.cup svg{width:100%;height:100%;display:block;animation:bob 5s ease-in-out infinite}
+.ing{position:absolute;width:calc(var(--s,96px)*var(--k));aspect-ratio:1;translate:-50% -50%;transform:translateX(calc(var(--d,0)*var(--z)*-160px)) rotate(calc(var(--r)*1deg + var(--d,0)*var(--z)*50deg));filter:drop-shadow(0 10px 8px rgba(0,0,0,.18))}
+.ing svg{width:100%;height:100%;display:block;overflow:visible}
+@keyframes bob{50%{transform:translateY(-12px)}}
+
+.bar{position:absolute;z-index:4;left:max(5vw,16px);right:max(5vw,16px);bottom:22px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;padding:10px 12px 10px 14px;border-radius:28px;background:rgba(16,12,10,.6);backdrop-filter:blur(10px);color:#fff}
+.pick{display:flex;gap:8px;margin-right:auto}
+.pick button{width:48px;height:48px;border-radius:50%;border:2px solid transparent;background:var(--bg);padding:3px;transition:transform .2s}
+.pick button svg{width:100%;height:100%;display:block}
+.pick button[aria-current=true]{border-color:#fff;transform:translateY(-4px)}
+.sizes{display:flex;gap:4px;background:rgba(255,255,255,.12);border-radius:999px;padding:4px}
+.sizes button{border:0;background:none;border-radius:999px;min-width:44px;min-height:40px;font-weight:700}
+.sizes button[aria-pressed=true]{background:#fff;color:#141010}
+.price{font:700 22px/1 "DM Sans",sans-serif;white-space:nowrap;font-variant-numeric:tabular-nums}
+.add{border:0;border-radius:999px;background:var(--cbg);color:var(--cink);min-height:48px;padding:0 22px;font-weight:700;transition:background-color .6s,color .6s}
+.arrows{display:flex;gap:6px}
+.arrows button{width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(255,255,255,.5);background:none;font-size:20px;line-height:1}
+
+.marq{overflow:hidden;padding-block:22px;border-block:1px solid rgba(255,255,255,.14)}
+.marq div{display:flex;width:max-content;animation:roll 38s linear infinite}
+.marq span{font:clamp(44px,6vw,76px)/1 Anton,Impact,sans-serif;padding-right:.5em;white-space:nowrap}
+@keyframes roll{to{transform:translateX(-50%)}}
+
+h2.sec{font:italic 500 clamp(36px,4.6vw,52px)/1.05 Fraunces,Georgia,serif;letter-spacing:-.02em;margin:0 0 10px}
+.lead{font-size:17px;max-width:60ch;margin:0 0 32px;color:#e6ded4}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px}
+.card{background:var(--bg);color:var(--ink);border-radius:26px;padding:22px;display:grid;grid-template-columns:110px minmax(0,1fr);gap:4px 18px;align-items:center}
+.card svg{grid-row:span 3;width:110px;height:170px}
+.card h3{font:italic 500 26px/1.1 Fraunces,Georgia,serif;margin:0}
+.card p{margin:0;font-size:15px}
+.card .row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:6px}
+.card .row b{font-size:19px;white-space:nowrap}
+.card button{border:1.5px solid currentColor;background:none;border-radius:999px;min-height:44px;padding:0 18px;font-weight:700}
+
+.stores{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:32px 5vw;align-items:start}
+.stores ul{list-style:none;margin:0;padding:0}
+.stores li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;padding:18px 0;border-top:1px solid rgba(255,255,255,.16)}
+.stores li:last-child{border-bottom:1px solid rgba(255,255,255,.16)}
+.stores li b{font-size:19px}
+.stores li span{color:#d8cfc4}
+.stores li em{font-style:normal;white-space:nowrap;grid-row:span 2;align-self:center;font-weight:500}
+.contact{font-size:17px;color:#e6ded4}
+footer{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline;border-top:1px solid rgba(255,255,255,.14);color:#cfc6ba;font-size:14px}
+footer .logo{color:#fff;margin-right:auto}
+
+.toast{position:fixed;z-index:9;left:50%;bottom:24px;translate:-50% 0;background:#fff;color:#141010;border-radius:999px;padding:12px 22px;font-weight:700;opacity:0;transform:translateY(12px);transition:.3s;pointer-events:none;max-width:calc(100vw - 32px)}
+.toast.on{opacity:1;transform:none}
+
+@media(max-width:900px){
+ .slide{grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "stage" "body";align-content:start;min-height:0;padding:92px 16px 28px}
+ .word{left:50%;top:48%;font-size:clamp(96px,30vw,200px)}
+ .stage{height:min(58vw,440px);min-height:330px;margin:8px 0 40px}
+ .body{max-width:none}
+ .bar{position:static;margin:14px 16px 0;border-radius:22px;background:rgba(255,255,255,.08);backdrop-filter:none}
+ .pick{margin-right:0;width:100%;justify-content:space-between}
+ .stores{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:600px){
+ .nav{gap:12px}.nav a.l{display:none}
+ .head h2{font-size:44px}
+ .pick button{width:44px;height:44px}
+ .card{grid-template-columns:86px minmax(0,1fr)}.card svg{width:86px;height:132px}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ .cup svg,.marq div{animation:none}
+ .cup,.ing,.word{transform:none}.word{translate:-50% -50%}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <clipPath id="cc"><path d="M56 160H244L219 418Q217 436 199 436H101Q83 436 81 418Z"/></clipPath>
+  <linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".24"/><stop offset=".3" stop-color="#000" stop-opacity="0"/><stop offset=".55" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#000" stop-opacity=".3"/></linearGradient>
+  <symbol id="cup" viewBox="0 0 300 460">
+   <ellipse cx="150" cy="446" rx="96" ry="11" fill="#000" opacity=".22"/>
+   <rect x="168" y="4" width="22" height="190" rx="7" fill="var(--st)" transform="rotate(12 179 100)"/>
+   <g clip-path="url(#cc)">
+    <rect x="40" y="150" width="220" height="300" fill="var(--lb)"/>
+    <path d="M40 150H260V262C226 284 192 244 150 262S78 246 40 270Z" fill="var(--lt)"/>
+    <path d="M40 150H260V178C230 168 200 192 170 180S100 172 40 186Z" fill="var(--cr)" opacity=".9"/>
+    <path d="M74 160v52a8 8 0 0 0 16 0V160ZM120 160v30a8 8 0 0 0 16 0V160ZM196 160v64a8 8 0 0 0 16 0V160Z" fill="var(--dz)"/>
+    <rect x="96" y="286" width="44" height="44" rx="9" fill="#fff" opacity=".3" transform="rotate(-14 118 308)"/>
+    <rect x="166" y="352" width="40" height="40" rx="9" fill="#fff" opacity=".24" transform="rotate(18 186 372)"/>
+    <rect x="40" y="150" width="220" height="300" fill="url(#sh)"/>
+   </g>
+   <path d="M56 160H244L219 418Q217 436 199 436H101Q83 436 81 418Z" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="3"/>
+   <path d="M80 184L97 410" stroke="#fff" stroke-opacity=".38" stroke-width="9" stroke-linecap="round"/>
+   <circle cx="150" cy="334" r="38" fill="var(--dz)" stroke="#fff" stroke-width="3"/>
+   <text x="150" y="342" text-anchor="middle" font-size="25" fill="#fff" font-family="Fraunces,Georgia,serif" font-style="italic">gole</text>
+   <path d="M58 150C58 64 242 64 242 150Z" fill="var(--cr)"/>
+   <path d="M72 136C82 112 104 112 112 128C122 104 152 100 160 124C170 104 200 108 204 130C214 116 230 122 230 140" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="5" stroke-linecap="round"/>
+   <path d="M80 118q14-16 28 0t28 0t28 0t28 0t28 0" fill="none" stroke="var(--dz)" stroke-width="7" stroke-linecap="round"/>
+   <path d="M50 152C50 40 250 40 250 152Z" fill="#fff" fill-opacity=".12" stroke="#fff" stroke-opacity=".6" stroke-width="3"/>
+   <path d="M76 112C86 82 110 68 134 64" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="5" stroke-linecap="round"/>
+   <rect x="42" y="146" width="216" height="16" rx="8" fill="#fff" fill-opacity=".62"/>
+  </symbol>
+  <symbol id="leaf" viewBox="-50 -50 100 100"><path d="M-42 12C-32-36 22-46 44-30C36 6 0 36-42 12Z" fill="#76c043"/><path d="M-42 12C-6-6 18-20 44-30" fill="none" stroke="#3f7f1d" stroke-width="3"/><path d="M-20 6C-24-6-22-18-14-26" fill="none" stroke="#b7e48d" stroke-width="3" stroke-linecap="round"/></symbol>
+  <symbol id="ice" viewBox="-50 -50 100 100"><rect x="-34" y="-34" width="68" height="68" rx="14" fill="#fff" fill-opacity=".34" stroke="#fff" stroke-opacity=".8" stroke-width="3"/><path d="M-20-18L12-24" stroke="#fff" stroke-width="6" stroke-linecap="round"/></symbol>
+  <symbol id="drop" viewBox="-50 -50 100 100"><path d="M0-42C18-15 30 2 30 16A30 30 0 0 1-30 16C-30 2-18-15 0-42Z" fill="var(--lt)" stroke="#fff" stroke-opacity=".5" stroke-width="2"/><ellipse cx="-11" cy="12" rx="6" ry="11" fill="#fff" opacity=".55"/></symbol>
+  <symbol id="morango" viewBox="-50 -50 100 100"><path d="M0 42C-30 26-40-4-32-18C-20-32 20-32 32-18C40-4 30 26 0 42Z" fill="#e5304a"/><path d="M-22-14C-26 2-20 18-6 30" fill="none" stroke="#ff7a8c" stroke-width="5" stroke-linecap="round"/><g fill="#ffe3a3"><ellipse cx="-12" cy="-6" rx="2.5" ry="4"/><ellipse cx="8" cy="-10" rx="2.5" ry="4"/><ellipse cx="18" cy="6" rx="2.5" ry="4"/><ellipse cx="-2" cy="10" rx="2.5" ry="4"/><ellipse cx="8" cy="24" rx="2.5" ry="4"/><ellipse cx="-14" cy="18" rx="2.5" ry="4"/></g><path d="M-26-22L-8-30L0-44L8-30L26-22L8-20L0-26L-8-20Z" fill="#3e9b3a"/></symbol>
+  <symbol id="bean" viewBox="-50 -50 100 100"><ellipse rx="26" ry="36" fill="#4b2a1a"/><path d="M0-32C-12-10 12 10 0 32" fill="none" stroke="#24130a" stroke-width="5"/><ellipse cx="-11" cy="-12" rx="5" ry="12" fill="#fff" opacity=".16"/></symbol>
+  <symbol id="caramelo" viewBox="-50 -50 100 100"><path d="M-30-14L0-30L30-14L0 2Z" fill="#f2b35c"/><path d="M-30-14L0 2V34L-30 18Z" fill="#d4862b"/><path d="M0 2L30-14V18L0 34Z" fill="#a8601b"/><path d="M-14-16L4-24" stroke="#fff" stroke-opacity=".6" stroke-width="4" stroke-linecap="round"/></symbol>
+  <symbol id="acai" viewBox="-50 -50 100 100"><circle r="30" fill="#3a1d5e"/><circle cx="-10" cy="-10" r="8" fill="#fff" opacity=".24"/><path d="M-7-28L0-38L7-28Z" fill="#24103d"/><circle cy="-27" r="5" fill="#24103d"/></symbol>
+  <symbol id="maracuja" viewBox="-50 -50 100 100"><circle r="40" fill="#5e2450"/><circle r="33" fill="#ffc72a"/><circle r="22" fill="#ffdc63"/><g fill="#2b1b10"><ellipse cx="-12" cy="-8" rx="3" ry="4.5"/><ellipse cx="10" cy="-12" rx="3" ry="4.5"/><ellipse cx="14" cy="8" rx="3" ry="4.5"/><ellipse cx="-6" cy="14" rx="3" ry="4.5"/><ellipse cx="1" cy="0" rx="3" ry="4.5"/><ellipse cx="-17" cy="6" rx="3" ry="4.5"/><ellipse cx="4" cy="-21" rx="3" ry="4.5"/><ellipse cx="19" cy="-3" rx="3" ry="4.5"/></g></symbol>
+  <symbol id="manga" viewBox="-50 -50 100 100"><rect x="-26" y="-26" width="52" height="52" rx="9" fill="#ffae1a"/><path d="M-26-10V-17A9 9 0 0 1-17-26H18" fill="none" stroke="#ffd77a" stroke-width="6" stroke-linecap="round"/><path d="M26 0V17A9 9 0 0 1 17 26H-6" fill="none" stroke="#e08600" stroke-width="5" stroke-linecap="round"/></symbol>
+  <symbol id="choc" viewBox="-50 -50 100 100"><path d="M-30-10L-8-32L28-20L32 14L4 32L-26 20Z" fill="#3b2217"/><path d="M-8-32L28-20L6-4L-30-10Z" fill="#5a3624"/></symbol>
+ </defs>
+</svg>
+
+<header class="nav">
+ <a class="logo" href="#sabores">gole</a>
+ <a class="l" href="#sabores">Sabores</a>
+ <a class="l" href="#cardapio">Cardápio</a>
+ <a class="l" href="#lojas">Lojas</a>
+ <button class="bag" id="bag" type="button">Sacola (0)</button>
+</header>
+
+<main>
+ <section class="hero" id="sabores" aria-label="Sabores">
+  <div class="track" id="track" tabindex="0" aria-label="Arraste para o lado para trocar de sabor"></div>
+  <div class="bar">
+   <div class="pick" id="pick" aria-label="Escolher sabor"></div>
+   <div class="sizes" id="sizes" aria-label="Tamanho">
+    <button type="button" data-i="0" aria-pressed="false">P</button>
+    <button type="button" data-i="1" aria-pressed="true">M</button>
+    <button type="button" data-i="2" aria-pressed="false">G</button>
+   </div>
+   <span class="price" id="price"></span>
+   <button class="add" id="add" type="button">Adicionar</button>
+   <div class="arrows"><button type="button" id="prev" aria-label="Sabor anterior">←</button><button type="button" id="next" aria-label="Próximo sabor">→</button></div>
+  </div>
+ </section>
+
+ <div class="marq" aria-hidden="true"><div id="marq"></div></div>
+
+ <section class="band" id="cardapio">
+  <div class="wrap">
+   <h2 class="sec">O cardápio</h2>
+   <p class="lead">Seis bebidas geladas, cada uma com seu próprio universo. Toque em Provar para entrar nele.</p>
+   <div class="grid" id="grid"></div>
+  </div>
+ </section>
+
+ <section class="band" id="lojas">
+  <div class="wrap stores">
+   <div>
+    <h2 class="sec">Onde tomar</h2>
+    <p class="contact">Três balcões em São Paulo. Encomendas para eventos pelo telefone (11) 5555-0142.</p>
+   </div>
+   <ul>
+    <li><b>Pinheiros</b><em>8h às 21h</em><span>Rua dos Pinheiros, 1200</span></li>
+    <li><b>Centro</b><em>7h às 19h</em><span>Rua Direita, 88, seg. a sex.</span></li>
+    <li><b>Moema</b><em>10h às 22h</em><span>Av. Ibirapuera, 2400, todos os dias</span></li>
+   </ul>
+  </div>
+ </section>
+</main>
+
+<footer class="band">
+ <span class="logo">gole</span>
+ <span>Protótipo: marca, preços e lojas são fictícios.</span>
+ <span>Feito só com HTML, CSS e SVG.</span>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+const F=[
+ {n:'Matcha Ritual',w:'MATCHA',t:'Encontre seu momento verde.',d:'Matcha cerimonial batido na hora com leite de aveia e um fio de baunilha. Cremoso, calmo, com o amargor na medida.',notes:['Matcha','Aveia','Baunilha'],p:18.9,bg:'#3f7a30',deep:'#13220e',ink:'#f4f8ea',lt:'#a9cf6e',lb:'#d9ebb4',cr:'#f1f5df',dz:'#5d8f2e',st:'#2f5d22',ing:['leaf','ice','leaf','drop','ice','leaf','drop']},
+ {n:'Caramelo Salgado',w:'CARAMELO',t:'Doce, com uma pitada de mar.',d:'Espresso gelado, calda de caramelo feita na casa e flor de sal. Termina com chantilly e mais caramelo por cima.',notes:['Espresso','Caramelo','Flor de sal'],p:19.9,bg:'#8a4b2a',deep:'#24130a',ink:'#fbf0e4',lt:'#c9874a',lb:'#e8c08f',cr:'#f8ead8',dz:'#9c4f17',st:'#5b2c10',ing:['caramelo','bean','caramelo','drop','ice','caramelo','bean']},
+ {n:'Morango Nuvem',w:'MORANGO',t:'Leve como fim de tarde.',d:'Morango batido com leite e creme de baunilha, pedaços de fruta no fundo do copo e espuma rosada no topo.',notes:['Morango','Leite','Baunilha'],p:18.9,bg:'#ec7f9c',deep:'#2a0a14',ink:'#3a0b19',lt:'#f6a9bd',lb:'#fde0e7',cr:'#fff3f6',dz:'#d23a5f',st:'#b0203f',ing:['morango','ice','morango','drop','morango','ice','drop']},
+ {n:'Maracujá Tropical',w:'MARACUJÁ',t:'Um gole de verão.',d:'Polpa de maracujá com manga, chá verde gelado e sementes inteiras. Azedinho na entrada, doce no fim.',notes:['Maracujá','Manga','Chá verde'],p:17.9,bg:'#f4b41a',deep:'#2a1c04',ink:'#2a1a05',lt:'#f6a623',lb:'#ffd56a',cr:'#fff3cf',dz:'#e0711b',st:'#c2410c',ing:['maracuja','manga','maracuja','drop','manga','leaf','ice']},
+ {n:'Açaí Sonho',w:'AÇAÍ',t:'Mergulhe em algo mais denso.',d:'Açaí puro com banana e mirtilo, batido cremoso e coberto com chantilly de lavanda. O mais encorpado da casa.',notes:['Açaí','Banana','Mirtilo'],p:21.9,bg:'#5a36a6',deep:'#170d2e',ink:'#f5f0ff',lt:'#7b3f9e',lb:'#c7a4e0',cr:'#f1e8fb',dz:'#3b1660',st:'#2a0e4a',ing:['acai','leaf','acai','acai','drop','acai','ice']},
+ {n:'Mocha Meia-Noite',w:'MOCHA',t:'Para quem fica acordado.',d:'Espresso duplo, chocolate 70% e leite gelado, com lascas de chocolate e grãos tostados por cima.',notes:['Espresso duplo','Chocolate 70%','Leite'],p:20.9,bg:'#2a1e18',deep:'#0f0b09',ink:'#f6ece2',lt:'#5a3726',lb:'#9b6a4e',cr:'#efe2d3',dz:'#2a160d',st:'#8a5a3c',ing:['bean','choc','bean','drop','choc','bean','ice']}
+];
+// ingredient slots around the cup: x%, y%, size factor, parallax depth, rotation
+const SLOTS=[[10,16,1,1.4,-20],[86,12,.8,.7,25],[6,68,1.3,1.8,10],[90,60,1.1,1.5,-30],[28,92,.7,.6,40],[72,90,.9,1.1,-15],[62,4,.6,.5,60]];
+const SIZE=[{n:'P',ml:300,add:-3},{n:'M',ml:400,add:0},{n:'G',ml:500,add:3}];
+const $=id=>document.getElementById(id);
+const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const vars=f=>`--bg:${f.bg};--ink:${f.ink};--lt:${f.lt};--lb:${f.lb};--cr:${f.cr};--dz:${f.dz};--st:${f.st}`;
+const cup='<svg viewBox="0 0 300 460" aria-hidden="true"><use href="#cup"/></svg>';
+const track=$('track'),reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let cur=-1,size=1,bag=0,raf=0,tt=0;
+
+track.innerHTML=F.map((f,i)=>`<article class="slide" style="${vars(f)}" role="group" aria-label="Sabor ${i+1} de ${F.length}: ${f.n}">
+ <div class="word" aria-hidden="true">${f.w}</div>
+ <div class="head"><h2>${f.n}</h2><p class="tag">${f.t}</p></div>
+ <div class="stage">${f.ing.map((g,j)=>{const[x,y,k,z,r]=SLOTS[j];return`<div class="ing" style="left:${x}%;top:${y}%;--k:${k};--z:${z};--r:${r};z-index:${z>1?2:0}"><svg viewBox="-50 -50 100 100" aria-hidden="true"><use href="#${g}"/></svg></div>`}).join('')}<div class="cup" style="z-index:1">${cup}</div></div>
+ <div class="body"><p>${f.d}</p><ul class="notes">${f.notes.map(x=>`<li>${x}</li>`).join('')}</ul></div>
+</article>`).join('');
+const slides=[...track.children];
+
+$('pick').innerHTML=F.map((f,i)=>`<button type="button" style="${vars(f)}" aria-label="${f.n}" data-i="${i}">${cup}</button>`).join('');
+$('grid').innerHTML=F.map((f,i)=>`<article class="card" style="${vars(f)}">${cup}<h3>${f.n}</h3><p>${f.notes.join(', ')}</p><div class="row"><b>${brl(f.p)}</b><button type="button" data-i="${i}">Provar</button></div></article>`).join('');
+const words=F.map(f=>`<span style="color:${f.bg==='#2a1e18'?'#9b6a4e':f.bg}">${f.w} ✦</span>`).join('');
+$('marq').innerHTML=words+words;
+
+function setCur(k){
+ if(k===cur)return;cur=k;const f=F[k],r=document.documentElement.style;
+ r.setProperty('--deep',f.deep);r.setProperty('--cbg',f.bg==='#2a1e18'?'#9b6a4e':f.bg);r.setProperty('--cink',k===5?'#fff':f.ink);
+ document.querySelectorAll('#pick button').forEach((b,i)=>b.setAttribute('aria-current',i===k));
+ price();
+}
+function price(){$('price').textContent=brl(F[cur].p+SIZE[size].add)}
+function paint(){
+ raf=0;const w=track.clientWidth||1,p=track.scrollLeft/w;
+ slides.forEach((s,i)=>{const d=i-p;s.style.setProperty('--d',Math.max(-1.5,Math.min(1.5,d)).toFixed(3))});
+ setCur(Math.max(0,Math.min(F.length-1,Math.round(p))));
+}
+function go(i){
+ i=(i+F.length)%F.length;
+ track.scrollTo({left:i*track.clientWidth,behavior:reduce?'auto':'smooth'});
+}
+track.addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(paint)},{passive:true});
+addEventListener('resize',()=>{track.scrollLeft=cur*track.clientWidth;paint()});
+$('prev').onclick=()=>go(cur-1);
+$('next').onclick=()=>go(cur+1);
+$('pick').onclick=e=>{const b=e.target.closest('button');if(b)go(+b.dataset.i)};
+$('grid').onclick=e=>{const b=e.target.closest('button');if(!b)return;$('sabores').scrollIntoView({behavior:reduce?'auto':'smooth'});go(+b.dataset.i)};
+$('sizes').onclick=e=>{const b=e.target.closest('button');if(!b)return;size=+b.dataset.i;document.querySelectorAll('#sizes button').forEach((x,i)=>x.setAttribute('aria-pressed',i===size));price()};
+$('add').onclick=()=>{
+ bag++;$('bag').textContent=`Sacola (${bag})`;
+ const t=$('toast');t.textContent=`${F[cur].n} ${SIZE[size].n} (${SIZE[size].ml} ml) na sacola`;t.classList.add('on');
+ clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2200);
+};
+$('bag').onclick=()=>{const t=$('toast');t.textContent=bag?`${bag} ${bag>1?'bebidas':'bebida'} na sacola. Checkout fica para a versão real.`:'Sua sacola está vazia.';t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2600)};
+addEventListener('keydown',e=>{
+ if(e.target.closest('input,textarea')||e.altKey||e.metaKey||e.ctrlKey)return;
+ if(e.key==='ArrowRight'){e.preventDefault();go(cur+1)}
+ if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1)}
+});
+paint();
+}
+</script>
+</body>
+</html>
