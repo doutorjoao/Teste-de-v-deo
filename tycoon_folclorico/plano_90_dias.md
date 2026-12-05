@@ -71,7 +71,61 @@
 
 ## 3. Espionando os concorrentes (prompt 3)
 
-> Feito com base no meu conhecimento do nicho, **sem dados ao vivo**. Para nomes de canais e números reais, posso rodar a pesquisa no vidIQ, se você autorizar o gasto de créditos.
+### 3.1 Dados reais (vidIQ, 05/12/2026)
+
+#### O que o público busca (buscas por mês no YouTube)
+
+| Busca | Buscas/mês | Tendência | Leitura |
+|---|---|---|---|
+| lobisomem | ~321 mil | estável | **A lenda mais buscada** do seu jogo. O leak do Lobisomem deve ser caprichado |
+| saci | ~199 mil | estável | A segunda mais buscada |
+| folclore brasileiro | ~142 mil | estável | 96% das buscas vêm do Brasil |
+| iara | ~90 mil | estável | |
+| curupira | ~44 mil | estável | |
+| mula sem cabeça | ~40 mil | **+132%** | Está subindo forte |
+| lendas do folclore brasileiro | ~30 mil | **+49%** | Bom termo para títulos de vídeo longo |
+| folclore brasileiro terror | ~8 mil | **+90%** | **O lado assustador está em alta** (Cuca, Lobisomem, Mula) |
+| o folclore brasileiro é assustador | ~4,7 mil | estável | Uma frase pronta para título |
+| caipora | ~11 mil | **+115%** | Uma lenda que **não está** no seu jogo, mas é candidata para uma atualização |
+| roblox tycoon | ~690 mil no mundo, ~29 mil no Brasil | estável | O público grande é gringo (EUA 23%), e as legendas em inglês fazem sentido |
+| roblox tycoon games | ~38 mil | **+140%** | O interesse por tycoons está crescendo |
+
+#### A concorrência direta: **ninguém faz Roblox + folclore de verdade**
+Na busca "folclore roblox", os vídeos mais vistos **não são jogos**: são memes e edits de folclore. Por exemplo, "Folclore Brasileiro☠️" tem **12 milhões** de views, um edit do Boitatá feito por um canal de Roblox pequeno (18 mil inscritos) tem **2,6 milhões**, e "Folclore Zoado" tem 6 milhões. **O público existe e é enorme, mas não existe nenhum jogo de folclore aparecendo.** Essa é a sua lacuna.
+
+**Detalhe importante:** quase todos esses virais saíram **em agosto e setembro**, por causa do Dia do Folclore (22/08) e das escolas. **Agosto é o seu "Natal".** Prepare uma grande atualização ou um evento no jogo para agosto.
+
+#### Devs de Roblox brasileiros para acompanhar
+| Canal | Inscritos | Formato | O que aprender |
+|---|---|---|---|
+| **tagZ** (@t.a.g.z_dev) | 3,8 mil | Shorts de devlog, com o link do jogo na descrição | **O modelo mais parecido com o seu.** Cresceu 35% em 30 dias postando cerca de 5 Shorts por semana |
+| **Doguin The Builder** (@builderdoguin) | 34 mil | Tutoriais de Studio e Blender | Cresceu 166% no ano. Mostra que tutorial PT-BR tem demanda |
+| **iBugou Dev** (@ibugoudev) | 17 mil | Shorts de dev com IA e números reais | Contar quanto o jogo fatura e o que deu errado gera interesse |
+| **Programador Roblox** | 45 mil | Vídeos longos | "Criei um JOGO no ROBLOX usando só o ChatGPT!" teve 48 mil views |
+| **Nub3rs** | 1,9 mil | Devlogs longos | "Criei Um Jogo Viral No Roblox Studio!" teve **44x** a média do canal |
+| **pegow** | 146 | Devlog | Com **146 inscritos**, "Criei um Jogo no Roblox em 24 Horas (E Quase Enlouqueci)" fez 5,8 mil views (24x). **Canal minúsculo também estoura** |
+| **Lokis** | 5 milhões | Gameplay de tycoon e simuladores | O público gigante de tycoon PT-BR. Um dia, quem sabe, ele joga o seu |
+
+#### Padrões dos títulos que estouraram (devlogs PT-BR)
+- **"Criei um jogo [VIRAL / de X] no Roblox…"** é a fórmula dominante.
+- **Desafio de tempo:** "em 24 horas", "em 7 dias".
+- **IA no título:** "usando IA", "com Claude Code", "só com o ChatGPT". Isso está em alta e você usa IA de verdade.
+- **Números e resultado:** "Comprei um jogo de 1.000 PLAYERS… e fiz ele BOMBAR" fez 108 mil views.
+- **Parênteses com emoção:** "(E Quase Enlouqueci)".
+
+#### O que domina os Shorts de tycoon agora
+- O jogo da moda é **"Roube um Ovo"**, e antes dele foi "Roube um Brainrot". Os Shorts que estouram são de **"upei minha base pro nível X"**, de **POV** e de **"ele fez algo IMPERDOÁVEL"**.
+- Também apareceu um "Roube um Exu" (15 mil views), um jogo de "roube" com tema brasileiro. **Ideia para o jogo:** uma mecânica de **roubar ou capturar lendas da base dos outros** pegaria carona nessa tendência.
+- **Duração** dos virais: de 13 a 50 segundos, como no plano.
+- O formato **"quem ganha?"** está forte: "Lendas do Brasil x Lendas do Mundo. Quem ganha?" fez **967 mil views em 5 dias**. Combina com a ideia #7 (ranking de lendas).
+
+#### O que mudou no plano por causa dos dados
+1. **Ordem dos leaks:** o **Lobisomem** (a mais buscada) e a **Mula** (que mais cresce) sobem na fila. O Saci continua abrindo a série.
+2. **Títulos de vídeo longo** passam a usar a fórmula "Criei um jogo…": por exemplo, "Criei um jogo de Roblox com o FOLCLORE BRASILEIRO (usando IA)".
+3. Uma **série "quem ganha?"** com as lendas entra nos Shorts.
+4. O lado **terror** do folclore ganha mais espaço (busca +90%).
+5. **Evento de agosto** (Dia do Folclore) entra como meta depois dos 90 dias.
+6. A **Caipora** é forte candidata para a primeira lenda nova.
 
 ### 10 tipos de canal para estudar
 
@@ -113,13 +167,13 @@ L = vídeo longo · S = Short
 
 | # | Formato | 3 opções de título | Thumbnail (até 4 palavras) | Gancho (primeiros segundos) | Por que dá clique |
 |---|---|---|---|---|---|
-| 1 | L | Criei um jogo de Roblox com o folclore brasileiro · Coloquei o Saci no Roblox (e mais 7 lendas) · Meu jogo de Roblox sobre lendas brasileiras | **FOLCLORE NO ROBLOX** + avatar e lendas | "O folclore brasileiro nunca teve um jogo de verdade no Roblox. Então eu fiz um." | Novidade + desafio |
+| 1 | L | Criei um jogo de Roblox com o FOLCLORE BRASILEIRO (usando IA) · Coloquei o Saci no Roblox (e mais 7 lendas) · Criei um tycoon com as lendas do Brasil | **FOLCLORE NO ROBLOX** + avatar e lendas | "O folclore brasileiro nunca teve um jogo de verdade no Roblox. Então eu fiz um." | Novidade + desafio |
 | 2 | S | O Saci chegou no meu jogo · LEAK #01: Saci · Ninguém fez isso no Roblox ainda | **LEAK #01** | "Esse é o primeiro leak do meu jogo…" | Série + exclusividade |
 | 3 | S | A Cuca do meu jogo é assustadora · LEAK: a Cuca · Coloquei a Cuca no Roblox | **ELA CHEGOU** | Tela escura, risada da Cuca | Medo + curiosidade |
 | 4 | L | Fiz um tycoon de Roblox em 30 dias · 30 dias criando um jogo de Roblox · Do zero ao jogo pronto | **30 DIAS** + antes/depois | "Dia 1: terreno vazio. Dia 30:" (corte para a base pronta) | Transformação |
 | 5 | S | Base nível 1 vs. nível máximo · Olha a diferença · Quanto tempo pra maximizar? | **1 vs MAX** | Corte seco do vazio para o completo | Contraste visual |
 | 6 | L | A lenda real da Cuca vs. a do meu jogo · O que é verdade sobre a Cuca? · A Cuca é do Monteiro Lobato? | **REAL vs JOGO** | "A Cuca que você conhece nem é a original." | Surpresa + aprendizado |
-| 7 | S | Qual lenda é a mais forte? · Ranking das lendas do meu jogo · Vote na sua | **QUAL A MAIS FORTE?** | "Só uma pode ser a mais forte…" | Opinião e comentários |
+| 7 | S | Lendas do Brasil: quem ganha? · Lobisomem x Mula: quem ganha? · Qual lenda é a mais forte? (série "quem ganha?") | **QUAL A MAIS FORTE?** | "Só uma pode ser a mais forte…" | Opinião e comentários |
 | 8 | L | Quanto meu jogo de Roblox ganhou na 1ª semana · Mostrei os números do meu jogo · Meu jogo fez X Robux | **X ROBUX?** | "Vou mostrar quanto meu jogo deu de verdade." | Números reais |
 | 9 | S | Esse bug quase destruiu meu jogo · O Boitatá queimou tudo (bug) · Bug engraçado no meu jogo | **BUG??** | O bug acontecendo, sem contexto | Humor e surpresa |
 | 10 | L | Como fiz o fogo do Boitatá no Roblox Studio · Efeito de fogo fácil no Roblox · Tutorial: cobra de fogo | **FOGO NO ROBLOX** | O efeito pronto primeiro, depois "vou te mostrar como" | Mostra o resultado antes |
@@ -214,12 +268,12 @@ Duração ideal: **15 a 35 s**. O "loop" é um final que emenda no começo, para
 |---|---|---|---|---|
 | 1 | Apresentação do jogo | "O folclore brasileiro chegou no Roblox." | 35 s | "Qual lenda primeiro?" |
 | 2 | LEAK #01 Saci | "Leak número 1." | 20 s | "Próximo leak: ???" |
-| 3 | LEAK #02 Boitatá | Fogo na tela escura | 20 s | Termina no fogo do começo |
-| 4 | LEAK #03 Iara | "Não entra nesse rio." | 20 s | Volta ao rio calmo |
-| 5 | LEAK #04 Lobisomem | Lua cheia + uivo | 20 s | Uivo final = uivo inicial |
+| 3 | LEAK #02 Lobisomem (a lenda mais buscada) | Lua cheia + uivo | 20 s | Uivo final = uivo inicial |
+| 4 | LEAK #03 Boitatá | Fogo na tela escura | 20 s | Termina no fogo do começo |
+| 5 | LEAK #04 Mula sem Cabeça (busca +132%) | "Como animar um cavalo sem cabeça?" | 25 s | Pergunta sem resposta |
 | 6 | LEAK #05 Cuca | Risada | 20 s | Risada em loop |
-| 7 | LEAK #06 Curupira | Pegadas ao contrário | 20 s | "Pra que lado ele foi?" |
-| 8 | LEAK #07 Mula sem Cabeça | "Como animar um cavalo sem cabeça?" | 25 s | Pergunta sem resposta |
+| 7 | LEAK #06 Iara | "Não entra nesse rio." | 20 s | Volta ao rio calmo |
+| 8 | LEAK #07 Curupira | Pegadas ao contrário | 20 s | "Pra que lado ele foi?" |
 | 9 | LEAK #08 Boto | "Ele só aparece de noite…" | 20 s | Pôr do sol → noite → volta |
 | 10 | Base nível 1 vs. máximo | Corte seco | 15 s | Volta ao nível 1 |
 | 11 | Ranking de força das lendas | "Só uma é a mais forte" | 30 s | "Concorda?" |
@@ -369,9 +423,9 @@ Eu te devolvo: **o que funcionou**, **o que repetir** e **uma única coisa para 
 | Semana | Foco | Entregas |
 |---|---|---|
 | 1 | Criar as contas e lançar | Contas nas 3 redes com a identidade AdvHacker · Short de apresentação · LEAK #01 Saci · 3 Shorts extras |
-| 2 | Primeiro devlog | **Devlog #1** (roteiro da seção 5) · LEAK #02 Boitatá · 3 Shorts |
-| 3 | Testar ganchos | LEAK #03 Iara · 4 Shorts com ganchos diferentes (pergunta, susto, número, contraste) |
-| 4 | Primeira revisão | **Devlog #2** "Lenda real vs. jogo" · LEAK #04 Lobisomem · 3 Shorts · **revisão do mês** |
+| 2 | Primeiro devlog | **Devlog #1** (roteiro da seção 5) · LEAK #02 Lobisomem · 3 Shorts |
+| 3 | Testar ganchos | LEAK #03 Boitatá · 4 Shorts com ganchos diferentes (pergunta, susto, número, contraste) |
+| 4 | Primeira revisão | **Devlog #2** "Lenda real vs. jogo" · LEAK #04 Mula sem Cabeça · 3 Shorts · **revisão do mês** |
 
 **🎯 Marco do dia 30:**
 - ✅ 18 a 20 Shorts e 2 vídeos longos postados nas 3 redes
@@ -383,8 +437,8 @@ Eu te devolvo: **o que funcionou**, **o que repetir** e **uma única coisa para 
 | Semana | Foco | Entregas |
 |---|---|---|
 | 5 | Público participa | Enquete: "qual lenda é a próxima?" · LEAK #05 Cuca · Short "vocês pediram" |
-| 6 | Outros jogos | **Devlog #3** "Joguei os tycoons mais famosos" (traz público novo) · LEAK #06 Curupira |
-| 7 | Público gringo | 2 Shorts pensados para o inglês · LEAK #07 Mula |
+| 6 | Outros jogos | **Devlog #3** "Joguei os tycoons mais famosos" (traz público novo) · LEAK #06 Iara |
+| 7 | Público gringo | 2 Shorts pensados para o inglês · LEAK #07 Curupira |
 | 8 | Preparar o lançamento | **Devlog #4** "Mostrei os números do meu jogo" · LEAK #08 Boto · contagem regressiva |
 
 **🎯 Marco do dia 60:**
