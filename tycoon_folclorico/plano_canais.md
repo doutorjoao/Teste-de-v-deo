@@ -8,32 +8,37 @@ Estilo: só o avatar aparece, narração com voz de IA (gerada depois), portugu�
 
 ## 1. Identidade (igual nas três redes)
 
-**Nome do perfil:** Tycoon Folclórico
-**@ (handle):** `@tycoonfolclorico`. Se não estiver livre: `@tycoonfolclorico.rbx`, `@folclorotycoon` ou `@tycoonfolcloricorbx`.
+O perfil é do **criador** (você), e o Tycoon Folclórico é o primeiro jogo. Assim o canal continua servindo quando você fizer outros jogos.
+
+**Nome do perfil:** AdvHacker
+**@ (handle):** `@advhacker`. Se não estiver livre: `@advhacker.rbx`, `@advhackerrbx`, `@advhacker_dev` ou `@oadvhacker`.
 Use **o mesmo @ em todas as redes**, para quem achar você numa encontrar nas outras.
 
-**Foto de perfil:** seu avatar do Roblox em close, com fundo de uma cor forte (verde mata ou laranja fogo do Boitatá).
-**Banner do YouTube (2560×1440):** as 8 lendas lado a lado mais o nome do jogo, com "Leaks toda semana" num canto.
+**Foto de perfil:** `perfil/foto_perfil_1080.png` (avatar com contorno verde sobre o fundo de terminal hacker). Serve nas três redes.
+**Banner do YouTube:** `perfil/banner_youtube_2560x1440.png`. O nome e o rosto ficam dentro da área que aparece no celular.
+
+**Cores da marca:** preto `#080C0A`, verde terminal `#39FF78` e o laranja/vermelho do fogo. Use as mesmas nas thumbnails e nos textos dos vídeos.
+**Fonte dos títulos:** JetBrains Mono ExtraBold (estilo código).
 
 ### Bio curta (TikTok e Instagram, até 80 caracteres)
 ```
-🇧🇷 Tycoon com as lendas do folclore no Roblox
-🌎 Brazilian folklore tycoon | Leaks semanais
+>_ Dev de Roblox 🇧🇷 | Criando o Tycoon Folclórico
+🌎 Leaks • Devlogs | PT/EN
 ```
 
 ### Descrição do YouTube
 ```
-Bem-vindo ao canal oficial do Tycoon Folclórico, o jogo de Roblox onde você
-monta sua base com as lendas do folclore brasileiro: Saci, Cuca, Curupira,
-Mula sem Cabeça, Iara, Boitatá, Boto e Lobisomem.
+>_ Eu sou o AdvHacker, desenvolvedor de jogos no Roblox.
 
-O jogo ainda está em desenvolvimento e aqui você vê tudo primeiro:
-leaks, atualizações e os bastidores da criação.
+Estou criando o Tycoon Folclórico, um tycoon onde você monta sua base com as
+lendas do folclore brasileiro: Saci, Cuca, Curupira, Mula sem Cabeça, Iara,
+Boitatá, Boto e Lobisomem. Aqui você vê tudo primeiro: leaks, atualizações,
+bastidores e gameplay de outros jogos.
 
-🌎 EN: Official channel of Tycoon Folclórico, a Roblox tycoon based on
-Brazilian folklore legends. Weekly leaks and devlogs.
+🌎 EN: I'm AdvHacker, a Brazilian Roblox developer making Tycoon Folclórico,
+a tycoon based on Brazilian folklore legends. Weekly leaks and devlogs.
 
-🎮 Jogue / Play: [link do jogo]
+🎮 Tycoon Folclórico: [link do jogo]
 ```
 
 ---
