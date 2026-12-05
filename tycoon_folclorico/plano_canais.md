@@ -14,11 +14,11 @@ O perfil é do **criador** (você), e o Tycoon Folclórico é o primeiro jogo. A
 **@ (handle):** `@advhacker`. Se não estiver livre: `@advhacker.rbx`, `@advhackerrbx`, `@advhacker_dev` ou `@oadvhacker`.
 Use **o mesmo @ em todas as redes**, para quem achar você numa encontrar nas outras.
 
-**Foto de perfil:** `perfil/foto_perfil_1080.png` (avatar com contorno verde sobre o fundo de terminal hacker). Serve nas três redes.
+**Foto de perfil:** `perfil/foto_perfil_1080.png`, a arte do ChatGPT, no mesmo estilo do banner. Serve nas três redes. A versão antiga, com fundo de terminal, ficou em `perfil/foto_perfil_terminal_antiga.png`.
 **Banner do YouTube:** `perfil/banner_youtube_2560x1440.png`, a arte do ChatGPT adaptada ao tamanho do YouTube (o original está em `perfil/banner_chatgpt_original.png`). O nome e o rosto ficam dentro da área que aparece no celular.
 
-**Cores da marca:** preto `#080C0A`, verde terminal `#39FF78` e o laranja/vermelho do fogo. Use as mesmas nas thumbnails e nos textos dos vídeos.
-**Fonte dos títulos:** JetBrains Mono ExtraBold (estilo código).
+**Cores da marca:** roxo neon, laranja/vermelho do fogo e verde da selva, iguais aos do banner e da foto. Use as mesmas nas thumbnails e nos textos dos vídeos.
+**Fonte dos títulos:** letras grossas e arredondadas, brancas com contorno roxo, como o "AdvHacker" do banner.
 
 ### Bio curta (TikTok e Instagram, até 80 caracteres)
 ```
