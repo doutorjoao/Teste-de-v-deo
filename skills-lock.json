@@ -1,0 +1,981 @@
+{
+  "skills": {
+    "3d-asset-generation": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "9049e87b5ce3dc0cc147001ee4283755fa1b653382ee2be07f8c69c01989a502",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/3d-asset-generation/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "acestep": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "39380fc99029fd6a3bfeee43cf8fdd8c5ddb12528ad2312d49e29f0763cf12eb",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/acestep/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "agents": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "549f47191ec3fa652b12c28fb3d972a9841686cc78324c51eab3688b2379f647",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/agents/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "ai-video-gen": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "f2b97421c835349b7257b0cb2a5b419fc72e3fdde41f29e46e254553989510a5",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/ai-video-gen/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "anything2explainer": {
+      "commit": "885af45ce9ff16c57deab87cc35c926ff99e7e94",
+      "computedHash": "cfa7d6af609bc61f20a61a3af9be80485286ebd6f07563c2261ac4e2c0ca9735",
+      "installMode": "copy",
+      "skillPath": "SKILL.md",
+      "source": "Vincentwei1021/anything2explainer",
+      "sourceType": "github"
+    },
+    "atlas-cloud": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "ad8f2dbc26c578c0fe717d2527f5a176583ea2adf47ae35c54d813b08314d250",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/atlas-cloud/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "avatar-video": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "53dc3bd3bd8fa8f19bcfc7f887531e06b7a4107d81c76a9fe225372ee8da8a3a",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/avatar-video/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "azure-speech-to-text": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "1d21095132de0556a02dc163d3b781c2d9bdf3912ab87adf194ceb5eb19689b7",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/azure-speech-to-text/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "azure-text-to-speech": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "f26e3a8f6aaaa161cc41ef8b6e0d26a46e84d400ec890fe3cc71fc9312b01aa3",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/azure-text-to-speech/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "bang-motion": {
+      "commit": "c1aa65e921c970d858705fcb4a53a8294d1a4131",
+      "computedHash": "c83f81593fa6a25c8949b2ab95d8ef5c31da61e60a6d238902e6d1c8c8a2b8f4",
+      "installMode": "copy",
+      "skillPath": "SKILL.md",
+      "source": "bangtutorial/bang-motion",
+      "sourceType": "github"
+    },
+    "beautiful-mermaid": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "b7e9c24ed5f7e883d78fb82d36416e4f0bb89642efb60a18a6aadb91c59aaec6",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/beautiful-mermaid/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "bfl-api": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "fd864392758872eef54859a67a8a5ddef7ca2da6d0ef093bf05c15e4d43050bc",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/bfl-api/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "cartoon-3d-short": {
+      "commit": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+      "computedHash": "5e22407caaa66b02af5a6cb28b0a436da726cc857dfd4f09d03ee006aaa1fa28",
+      "installMode": "copy",
+      "skillPath": "SKILL.md",
+      "source": "mromidev/claude-animated-shorts",
+      "sourceType": "github"
+    },
+    "character-animation-qa": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "ad8a6916adb55b21341e150a02373cfbd3007845b2e8b5026d70037dee493297",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/character-animation-qa/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "comfyui": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "603b45dae2bab9b101efe430b6163abc6d7b73a5816a8234926bfd9339b7cd8d",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/comfyui/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "create-video": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "e20827b9511ccd3d2582e083731100df1e9bcf19a336a6a6a2e131f439f85b64",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/create-video/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "cut-mistakes": {
+      "commit": "10511e5af86fc47756ea89803b397422e2d89284",
+      "computedHash": "f7886e411efb7ec0cad51bcda89818e02040a5a2c567c6b622d14cf239457cf2",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/cut-mistakes/SKILL.md",
+      "source": "nateherkai/herk-edit-kit",
+      "sourceType": "github"
+    },
+    "cut-silences": {
+      "commit": "10511e5af86fc47756ea89803b397422e2d89284",
+      "computedHash": "f91a368ac3ad9c2f65c1db08f2dab687bf5b6f68163e48b200e95a001f9a234c",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/cut-silences/SKILL.md",
+      "source": "nateherkai/herk-edit-kit",
+      "sourceType": "github"
+    },
+    "d3-viz": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "e12719f580339913bbfcd7f00bf0324286afc045920e3079e6698283c07ce79c",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/d3-viz/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "dashscope": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "7b0d85cb8827432079bed39cee502935efdb46c3ca0d137e3ed607361e999a66",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/dashscope/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "doubao-tts": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "4919d41357b506a85c60c5e95cc686c02398b9bbd77109a1a535bcf02fb2e73f",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/doubao-tts/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "edit-video": {
+      "commit": "10511e5af86fc47756ea89803b397422e2d89284",
+      "computedHash": "59e09c5d9026482cb8f4511c38711e12b7b3acec515b3efe65fd1e54af53411c",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/edit-video/SKILL.md",
+      "source": "nateherkai/herk-edit-kit",
+      "sourceType": "github"
+    },
+    "elevenlabs": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "99d3e999702ecd13bbf24466c3e36cd3fb5e9c09a028c0086e7128aeaa5a977e",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/elevenlabs/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "faceswap": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "3e5e613fe3316084d7dc4ca99d989b80e2b847c7e59b6c55e4a9e2d412db9ee3",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/faceswap/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "ffmpeg": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "ff8e85c81bac9a0bc655b94893f06e60e34c42f3faa98ee60e2cdd51a0215013",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/ffmpeg/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "ffmpeg-skill": {
+      "commit": "f282621d55f25e8ded02afb369e7b996918b6854",
+      "computedHash": "da743e1b8adf7c46e5582553e478a731717af092c6bfa75f7dfd611ffae41b3a",
+      "installMode": "copy",
+      "skillPath": "SKILL.md",
+      "source": "kajisho5/ffmpeg-skill",
+      "sourceType": "github"
+    },
+    "figma": {
+      "commit": "7ffe83dfea4cbb9f4444af6cf73f6d3737c16ef4",
+      "computedHash": "8b33ef0be9ae3900b94dc6ad05b592bb8be200b1ca2b70ae74b615945f4419b2",
+      "installMode": "copy",
+      "skillPath": "skills/figma/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "fish-audio-tts": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "48ab733095c9a39064aefa539f144421ad474a25a178ff88d40d8622e3ca4c9e",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/fish-audio-tts/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "flux-best-practices": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "9aaa5c4b20c5d02b329f46d83c6e8f88e286a3c32e8830326a5d4a31616a1be6",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/flux-best-practices/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "framer-motion": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "f648969009711faec1ea01664cabf749655b4ed5f53b6359343e8548adc4bc08",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/framer-motion/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "gemini-omni": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "3f24245987d6c9464a91b3d44b18243940b5d8fda89b2982a60417f6aefc7175",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/gemini-omni/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "grok-media": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "3c43943f6ee0c37fc3f02ac1ae95a665f6859fc66dd6bb34a3d50cc32f25a1e0",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/grok-media/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "gsap-core": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "dfc8ba849fa8b81c8cc60964ee2a5fa8db4b2a2611801cf549a5b267b8284fa5",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/gsap-core/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "gsap-frameworks": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "67f75464e631435d1ecd7e8526b50012f6eff3e73d803c8ae806166541648bfa",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/gsap-frameworks/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "gsap-performance": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "4dd4382cad329927a248fbe55c426901f2bf4f5c598db6ef5ec38c19861b829f",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/gsap-performance/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "gsap-plugins": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "f0a123d7b5477f81ee2290035daf1e2c53e337789abb01d5caad65e6fe57883e",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/gsap-plugins/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "gsap-react": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "35fd08f2cbfc945f1a8cdd39e232882a19e27781a4043ee1bc71f65432f03389",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/gsap-react/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "gsap-scrolltrigger": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "c29c5a0fb1506a7f577fe68282eafc6df14b8d2b8ecd24f1f05836f5a0957b67",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/gsap-scrolltrigger/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "gsap-timeline": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "622140f48b7aa6bcf2f4d4c050b8fa20effa533688a1650854f5ffc1be169a0b",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/gsap-timeline/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "gsap-utils": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "d05b56284eea0118d481b8c673aff27cae66199282995bfe78315785f561002d",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/gsap-utils/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "heygen": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "805d0cf1910a2addc5b2528cf7bd5bc593660a5e8c6c0ab07770ba631e57ab34",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/heygen/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "hyperframes": {
+      "commit": "7ffe83dfea4cbb9f4444af6cf73f6d3737c16ef4",
+      "computedHash": "90694a2afbee7057f116a068baedd3612c5daeaa477dca09282b163f1cb08eea",
+      "installMode": "copy",
+      "skillPath": "skills/hyperframes/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "hyperframes-animation": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "f46d291d82c4879628e97b64e410cd28cf5723105788e7477b822ebb4d338c1b",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/hyperframes-animation/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "hyperframes-cli": {
+      "commit": "7ffe83dfea4cbb9f4444af6cf73f6d3737c16ef4",
+      "computedHash": "f6c3701ab03ddfa0532b6791465daeac8669a89232075d29ce8c093fccd9010a",
+      "installMode": "copy",
+      "skillPath": "skills/hyperframes-cli/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "hyperframes-core": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "0d8ecc2d692c50d64f85f0131b145886edf7d85364048b895d9c786339b38ed9",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/hyperframes-core/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "hyperframes-creative": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "6a609632a6baed0d418f80f0f79de6c5730e8028f78b8e10b860b11774e84a36",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/hyperframes-creative/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "hyperframes-media": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "37a22f13233dbf6ad49df39bfdd39138fab17a8068dd6724078152b1626ce6ad",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/hyperframes-media/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "hyperframes-registry": {
+      "commit": "7ffe83dfea4cbb9f4444af6cf73f6d3737c16ef4",
+      "computedHash": "8d9e1402bb396199a727c7bc7507f4fdfea099d082ef0049e1a259545ce98f1f",
+      "installMode": "copy",
+      "skillPath": "skills/hyperframes-registry/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "hyperframes-video-beats": {
+      "commit": "10511e5af86fc47756ea89803b397422e2d89284",
+      "computedHash": "616ccaebff1c00cb6fd4db78bee8612022d6ce9fe32d5d74edf4765d8bfaaa63",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/hyperframes-video-beats/SKILL.md",
+      "source": "nateherkai/herk-edit-kit",
+      "sourceType": "github"
+    },
+    "kling-official": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "79e68e06a7d5be5ff33e7cd9e134daad83687bbd1664a2d38954d12fc88be36d",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/kling-official/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "lottie-bodymovin": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "243554ba9d9ab3601e2ae7fa42300fa54ba3c5147c90b894b7b059189720ef4c",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/lottie-bodymovin/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "ltx2": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "31723f16cc144820d8b2dd78c40e4cfc98862d59617c780b6c44394def0d6e4d",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/ltx2/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "lyria": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "217d147716f054246aa3a2c666ab0608c938ebe5ea6c1a684c8d219f5c7b0545",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/lyria/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "make-a-video": {
+      "commit": "10511e5af86fc47756ea89803b397422e2d89284",
+      "computedHash": "c5d3c4131b600faa20aa9ef62b36dea94761d2b8e4e4a40b7fb745e3aa4ad3b9",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/make-a-video/SKILL.md",
+      "source": "nateherkai/herk-edit-kit",
+      "sourceType": "github"
+    },
+    "manim-composer": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "e6d151341a7be977e3fd41234bf75f7521da4dd2d9029f7a47de645ca94b3669",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/manim-composer/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "manimce-best-practices": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "72d195ae744e610814cc951fd3475a392d9c2dd47e0cc6d0af97874cf9bd85bc",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/manimce-best-practices/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "manimgl-best-practices": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "4b8d5305f1450f6f2a736acee491ac308af451d88cb430aa4b773011b13064cb",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/manimgl-best-practices/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "media-use": {
+      "commit": "7ffe83dfea4cbb9f4444af6cf73f6d3737c16ef4",
+      "computedHash": "866a0705a6135c362b47946393921ef2fba955fcc9fa8ccc45c496a995159784",
+      "installMode": "copy",
+      "skillPath": "skills/media-use/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "minimax-h3": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "68609b52453c91bff2d22778e873d9cb1d207a22a868d59b86444d7a1b0d076e",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/minimax-h3/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "motion-graphics": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "b18a15cc55ebd461058b7985078252c19ce15e8a1ae163653ee9ad44fbd2e312",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/motion-graphics/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "music": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "15e44ca1cf8db20b3e37823e05c664e42a2e18f5916626c5152208e34546c6be",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/music/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "music-to-video": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "a92845f3a51a11d3792f8c08780c02411bc035bcd34d597db37951a078fa2af1",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/music-to-video/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "pika-h3-flex": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "18e9517db8305199a8dca865639d13ee8089c5f4082d296f85b6c7670a5ca119",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/pika-h3-flex/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "playwright-recording": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "c3c91dcf435e40fe7594007e5294a0ea7f60e442262761d8c19ddec98e3b7612",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/playwright-recording/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "pose-library-design": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "9079fcdf432ed4ebdf4288c79abc3b5a296322a3c00cf7dc6f0aa078d6e7cf7b",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/pose-library-design/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "provider-model-refresh": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "4a5d282405b94c7b1a429fe0ce3210dec2aa07db450729603928690355e3b67b",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/provider-model-refresh/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "provider-refresh-oct23": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "ed930cf1681e2e4e31b32be03498b2acdb9a9bb06ca428dba03b766060513d18",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/provider-refresh-oct23/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "remotion": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "ea2ff25f24a10ee89a8c13d2fb107fec8eeec0430a6e68bb75857b6c395a3671",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/remotion/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "remotion-best-practices": {
+      "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "computedHash": "a3fa3a2e4dec900c3d77face87276c75888da901cf65f4c3ce5581ce7880f521",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-best-practices/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-captions": {
+      "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "computedHash": "b0270878c592f069a7aa1b1a14f7479307a736840475de99ed03648c9800efca",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-captions/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-create": {
+      "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "computedHash": "56c2b59c524e14be3bb0ab188dc23563907064cd1e51bdec6f014764abfe2e6f",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-create/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-docs": {
+      "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "computedHash": "63810291ce38e4caef87069419752affca4b71c94624e9075a0c1c438a53f580",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-docs/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-elements": {
+      "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "computedHash": "d128d27c75edb55d4977cf0873a578a3bb216a8b45d1e9c76322b931a1e864c6",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-elements/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-interactivity": {
+      "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "computedHash": "b939d11f80513eefa3a1a89b2edc1beb63393191cc532af580fe9220f0b6f762",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-interactivity/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-license": {
+      "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "computedHash": "5d3a19b97bd660a9385e73449a8c299da29b04d7e586fffcc79d674cc2739b68",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-license/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-maps": {
+      "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "computedHash": "bcb653aec4ce88a78be94718d5234aeec95abfde4b1a652a4b88b1bc55ce2915",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-maps/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-markup": {
+      "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "computedHash": "d5dd87088812ca411ca3f081358bb3462ea999a7fc356ebefacfa2620b2e450e",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-markup/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-multimedia": {
+      "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "computedHash": "ec31ec0e8abc753ad4970e7cb02a0902c97604d63654ad1aec198cf38145e78c",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-multimedia/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-render": {
+      "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "computedHash": "de172a6218f6361927f19ad200fc5a58c3a9a60429b4bcf891d7f608dd8d5247",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-render/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-saas": {
+      "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "computedHash": "ce21a1372a75a85aa5283e163b6b080c204a091522dd9e284675d40656960692",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-saas/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-studio": {
+      "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "computedHash": "10de2ae3b62ebe39c78f9afed012b1829baeba2982522f359f705c2e0de14b5b",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-studio/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-to-hyperframes": {
+      "commit": "7ffe83dfea4cbb9f4444af6cf73f6d3737c16ef4",
+      "computedHash": "9fe6e78f8a3730a6365cf27127e393b75de28b70f1958595fe423f2b5fd2866e",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-to-hyperframes/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "remotion-upgrade": {
+      "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "computedHash": "66fa41fe8d56f3ebf5bd0edc5933e87f73df19d09d12d063bd35193bc4336fa7",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-upgrade/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "reverse-any-video": {
+      "commit": "7ffe83dfea4cbb9f4444af6cf73f6d3737c16ef4",
+      "computedHash": "629189d5276f0611af7be5de4dca269fe26bac207ed978bb43e2235f5f0fb9ad",
+      "installMode": "copy",
+      "skillPath": "skills/reverse-any-video/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "seedance-2-0": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "137e877a0077bb84f7ed5adbaff62df88b1ae417e95127062ef64a64187adca8",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/seedance-2-0/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "seedance-2-5": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "bb663d081f164a3e02b8fba94aaf3c22815cc3359c9744af04aaf7483aa3a915",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/seedance-2-5/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "setup-api-key": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "aae820d1e863adbc7c024de7744af36197dffe6cef8fea06c989d7ae643b3bb2",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/setup-api-key/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "short-form-edit": {
+      "commit": "10511e5af86fc47756ea89803b397422e2d89284",
+      "computedHash": "d2df7ed8744df6ad65bc23b1814c2b2ef7cd39acdb3e2abe65d70dfc13eded61",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/short-form-edit/SKILL.md",
+      "source": "nateherkai/herk-edit-kit",
+      "sourceType": "github"
+    },
+    "short-form-video": {
+      "commit": "10511e5af86fc47756ea89803b397422e2d89284",
+      "computedHash": "c7015a904beb0c6fef7a013ad41755498c17879c6c41906b3096cd7a4c6ed13c",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/short-form-video/SKILL.md",
+      "source": "nateherkai/herk-edit-kit",
+      "sourceType": "github"
+    },
+    "slideshow": {
+      "commit": "7ffe83dfea4cbb9f4444af6cf73f6d3737c16ef4",
+      "computedHash": "b0c3701a36602b39c169cbcbde5918e8c0f5dcadf93535d55f0578deb445f24d",
+      "installMode": "copy",
+      "skillPath": "skills/slideshow/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "sound-effects": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "bde70ef2a9c8711c3acf7d64e06a63385a85f6b5e458de4c743ebb99ee9765f8",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/sound-effects/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "speech-to-text": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "05f65ca2de85ab025ee1d0e182f9c5103dc522bab580dbef47767a332aa042d0",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/speech-to-text/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "style-library": {
+      "commit": "10511e5af86fc47756ea89803b397422e2d89284",
+      "computedHash": "93d40d365f8eb6bfcf6bca9ca9c5a5be2a5f16f3302ae59ad6c7c3bfbd9c1049",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/style-library/SKILL.md",
+      "source": "nateherkai/herk-edit-kit",
+      "sourceType": "github"
+    },
+    "style-sampling": {
+      "commit": "7ffe83dfea4cbb9f4444af6cf73f6d3737c16ef4",
+      "computedHash": "2bfbe82c8a15f38ad5f9ce83d06f22e22aaedf3036100c6735aef25ea8e39663",
+      "installMode": "copy",
+      "skillPath": "skills/style-sampling/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "svg-character-animation": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "f97194f882d070bb45b0f75730944ed166a885c143883d595e433da81f1ccf69",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/svg-character-animation/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "synthetic-screen-recording": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "304ffd259c3480306f99bfd15613a68841dc35b0d1aa08c55b731e1f9045672e",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/synthetic-screen-recording/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "tailwind-design-system": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "ed12e3f057d4210b19e9053c5e487991d1e2c60af51ebb712a09b00cfbee64ef",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/tailwind-design-system/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "text-to-speech": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "bb6f3b3629fc653843eaf0c096a3b862a3ea6f0be4736c469859f3f23f0f304f",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/text-to-speech/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "threejs-animation": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "5087875aaba232e030801eb0e218bf258b7237ab121cb6bd74fe473efce05500",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/threejs-animation/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "threejs-fundamentals": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "8adc51050433d120a784e6421281cdad3b3d83de0b16823de655c8acfbbfb6ff",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/threejs-fundamentals/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "threejs-geometry": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "59674f3b106390008952b1d5df17e821a37bb265decfc2c9fd495ba521e81fd5",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/threejs-geometry/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "threejs-interaction": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "3b8abb07adfe5a1e4763cec8e1ce3dc438637e4bd72341bfe523fe9ba066db7e",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/threejs-interaction/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "threejs-lighting": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "d660e713407a0f5502b447ebed190d729c45928590915dec2f50ae2756d558e1",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/threejs-lighting/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "threejs-loaders": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "7d88d87264974c91cb6ea0abec0ee769986fc59d0eb08488a23cbf83c31c7413",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/threejs-loaders/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "threejs-materials": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "05645b76bde334e9101597aab782dd620a6f171b2ba9bc15e6af69e314a7615e",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/threejs-materials/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "threejs-postprocessing": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "97337a096e9d7e6aba7d42aeff3790166fc3ba457132b98aadf9e387a4d6e27d",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/threejs-postprocessing/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "threejs-shaders": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "c44d0e32fc15efff9e8fe44e1707bbd63eda161da95c1a942d6a6c64c03dc0b8",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/threejs-shaders/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "threejs-textures": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "0eef19cc1e500c796a0ecb8ed76a520d960069a173eb191a66ef0e20a722f6cf",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/threejs-textures/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "threejs-world-generation": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "384d885a715702be92294ef87dbb9dcfbc547663a42fa6d7e182681e49007cf8",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/threejs-world-generation/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "vercel-composition-patterns": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "2ba2062785661b85ef7ffa75c90c39aab8e1c2b38952f68294958cd36e84f557",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/vercel-composition-patterns/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "vercel-react-best-practices": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "c5435279c2df2b92defc3a29beb56c660bbe0aa163e0357eb80ca01f81898d85",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/vercel-react-best-practices/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "video-download": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "80af196de8c8d1037a457a492ed85c9a6abd79dda597039336f611a7919268fb",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/video-download/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "video-edit": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "505895d8fa45a0325eacb0d577193664e2716887dc50627f489a7420d33fc509",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/video-edit/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "video-shotcraft": {
+      "commit": "4f563b92a0faa6d401ed67249c369609cc304c60",
+      "computedHash": "be6ff335cec273f7a87e6ddae2b216a1cac4f25ea940b3e47f3911c926e08c0f",
+      "installMode": "copy",
+      "skillPath": "SKILL.md",
+      "source": "Vincentwei1021/video-shotcraft",
+      "sourceType": "github"
+    },
+    "video-storytelling": {
+      "commit": "10511e5af86fc47756ea89803b397422e2d89284",
+      "computedHash": "fbf85717c7264d48c959ea05b5b0f949bea8aeef8c5a94eaed354ec6ae0bb4ee",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/video-storytelling/SKILL.md",
+      "source": "nateherkai/herk-edit-kit",
+      "sourceType": "github"
+    },
+    "video-talkcraft": {
+      "commit": "da3b4d28ec6d4ee430001a0927785e21dd415252",
+      "computedHash": "190dad5df80e24de9cc0240e2a5e187cd7fb58210a747a87c6d6d7292249a604",
+      "installMode": "copy",
+      "skillPath": "SKILL.md",
+      "source": "Vincentwei1021/video-talkcraft",
+      "sourceType": "github"
+    },
+    "video-toolkit": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "95a9160e2bcabc31d7e7e46154bb9848e4a53c08b06f8685f898167d54066df1",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/video-toolkit/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "video-translate": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "a50ca351de788711110ef9c5ffa3c856e31cc110fb585dfc0ddf1529b6c6f0f1",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/video-translate/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "video-understand": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "1c6959becb79774805c94c2e3660b27139c9dc6ff501a0975a3ee395fc4a8c9f",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/video-understand/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "visual-style": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "cb2ff9eeadd7f1b8a83740bb391c9472046a2a1512f3df9939de52784ede7f24",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/visual-style/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "web-design-guidelines": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "4f68ae07187fb0d1fb78c88b503d089da4cf5a9d9625d1f2e425b1590bf96d92",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/web-design-guidelines/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    },
+    "website-to-video": {
+      "commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+      "computedHash": "8407cd2481ee0437f8116fd65a9449f69d6083e6b18745f3066fba595feb8d1f",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/website-to-video/SKILL.md",
+      "source": "OpenMontageInc/OpenMontage",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
